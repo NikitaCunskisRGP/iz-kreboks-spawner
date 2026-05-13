@@ -1,0 +1,1502 @@
+[
+    {
+        "sku": "KRB-1001",
+        "product_number": "PN-5001",
+        "price": 18.9,
+        "cost": 11.72,
+        "special_price": 16.63,
+        "special_price_from": "2026-05-10T21:53:17+00:00",
+        "special_price_to": "2026-05-27T21:53:17+00:00",
+        "is_new": true,
+        "is_featured": true,
+        "visible_individually": true,
+        "attribute_family_code": "mineralmesli",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "mm-kompleksie",
+            "mineralmesli"
+        ],
+        "image_keys": [
+            "kreboks-mineralmesli"
+        ],
+        "translations": {
+            "lv": {
+                "name": "NPK 16-16-16 kompleksais mēslojums, 25 kg",
+                "url_key": "npk-16-16-16-kompleksais-meslojums-25-kg",
+                "short_description_html": "<p>Līdzsvarots kompleksais mēslojums visām kultūraugu grupām.</p>",
+                "description_html": "<p>Līdzsvarots kompleksais mēslojums visām kultūraugu grupām.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "NPK 16-16-16 kompleksais mēslojums, 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Līdzsvarots kompleksais mēslojums visām kultūraugu grupām."
+            },
+            "eng": {
+                "name": "NPK 16-16-16 complex fertilizer, 25 kg",
+                "url_key": "npk-16-16-16-complex-fertilizer-25-kg-eng",
+                "short_description_html": "<p>Balanced complex fertilizer for all crop groups.</p>",
+                "description_html": "<p>Balanced complex fertilizer for all crop groups.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "NPK 16-16-16 complex fertilizer, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Balanced complex fertilizer for all crop groups."
+            },
+            "de": {
+                "name": "NPK 16-16-16 complex fertilizer, 25 kg",
+                "url_key": "npk-16-16-16-complex-fertilizer-25-kg-de",
+                "short_description_html": "<p>Balanced complex fertilizer for all crop groups.</p>",
+                "description_html": "<p>Balanced complex fertilizer for all crop groups.</p>",
+                "meta_title": "NPK 16-16-16 complex fertilizer, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Balanced complex fertilizer for all crop groups."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1002",
+        "product_number": "PN-5002",
+        "price": 24.5,
+        "cost": 15.19,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "mineralmesli",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "mm-kompleksie",
+            "mineralmesli"
+        ],
+        "image_keys": [
+            "kreboks-mineralmesli"
+        ],
+        "translations": {
+            "lv": {
+                "name": "NPK 8-24-24 rudens mēslojums, 25 kg",
+                "url_key": "npk-8-24-24-rudens-meslojums-25-kg",
+                "short_description_html": "<p>Rudens mēslošanai ar paaugstinātu fosfora un kālija saturu.</p>",
+                "description_html": "<p>Rudens mēslošanai ar paaugstinātu fosfora un kālija saturu.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "NPK 8-24-24 rudens mēslojums, 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Rudens mēslošanai ar paaugstinātu fosfora un kālija saturu."
+            },
+            "eng": {
+                "name": "NPK 8-24-24 autumn fertilizer, 25 kg",
+                "url_key": "npk-8-24-24-autumn-fertilizer-25-kg-eng",
+                "short_description_html": "<p>For autumn application with higher P and K.</p>",
+                "description_html": "<p>For autumn application with higher P and K.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "NPK 8-24-24 autumn fertilizer, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "For autumn application with higher P and K."
+            },
+            "de": {
+                "name": "NPK 8-24-24 autumn fertilizer, 25 kg",
+                "url_key": "npk-8-24-24-autumn-fertilizer-25-kg-de",
+                "short_description_html": "<p>For autumn application with higher P and K.</p>",
+                "description_html": "<p>For autumn application with higher P and K.</p>",
+                "meta_title": "NPK 8-24-24 autumn fertilizer, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "For autumn application with higher P and K."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1003",
+        "product_number": "PN-5003",
+        "price": 15.2,
+        "cost": 9.42,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "mineralmesli",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "mm-slapekla",
+            "mineralmesli"
+        ],
+        "image_keys": [
+            "kreboks-mineralmesli"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Amonija salpetrs 34,4%, 25 kg",
+                "url_key": "amonija-salpetrs-344-25-kg",
+                "short_description_html": "<p>Ātras iedarbības slāpekļa mēslojums graudaugiem.</p>",
+                "description_html": "<p>Ātras iedarbības slāpekļa mēslojums graudaugiem.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Amonija salpetrs 34,4%, 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Ātras iedarbības slāpekļa mēslojums graudaugiem."
+            },
+            "eng": {
+                "name": "Ammonium nitrate 34.4%, 25 kg",
+                "url_key": "ammonium-nitrate-344-25-kg-eng",
+                "short_description_html": "<p>Fast-acting nitrogen fertilizer for cereals.</p>",
+                "description_html": "<p>Fast-acting nitrogen fertilizer for cereals.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Ammonium nitrate 34.4%, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Fast-acting nitrogen fertilizer for cereals."
+            },
+            "de": {
+                "name": "Ammonium nitrate 34.4%, 25 kg",
+                "url_key": "ammonium-nitrate-344-25-kg-de",
+                "short_description_html": "<p>Fast-acting nitrogen fertilizer for cereals.</p>",
+                "description_html": "<p>Fast-acting nitrogen fertilizer for cereals.</p>",
+                "meta_title": "Ammonium nitrate 34.4%, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Fast-acting nitrogen fertilizer for cereals."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1004",
+        "product_number": "PN-5004",
+        "price": 19.8,
+        "cost": 12.28,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": true,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "mineralmesli",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "mm-slapekla",
+            "mineralmesli"
+        ],
+        "image_keys": [
+            "kreboks-mineralmesli"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Karbamīds 46%, 25 kg",
+                "url_key": "karbamids-46-25-kg",
+                "short_description_html": "<p>Koncentrēts slāpekļa mēslojums ar augstu N saturu.</p>",
+                "description_html": "<p>Koncentrēts slāpekļa mēslojums ar augstu N saturu.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Karbamīds 46%, 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Koncentrēts slāpekļa mēslojums ar augstu N saturu."
+            },
+            "eng": {
+                "name": "Urea 46%, 25 kg",
+                "url_key": "urea-46-25-kg-eng",
+                "short_description_html": "<p>Concentrated high-N nitrogen fertilizer.</p>",
+                "description_html": "<p>Concentrated high-N nitrogen fertilizer.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Urea 46%, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Concentrated high-N nitrogen fertilizer."
+            },
+            "de": {
+                "name": "Urea 46%, 25 kg",
+                "url_key": "urea-46-25-kg-de",
+                "short_description_html": "<p>Concentrated high-N nitrogen fertilizer.</p>",
+                "description_html": "<p>Concentrated high-N nitrogen fertilizer.</p>",
+                "meta_title": "Urea 46%, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Concentrated high-N nitrogen fertilizer."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1005",
+        "product_number": "PN-5005",
+        "price": 22.4,
+        "cost": 13.89,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "mineralmesli",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "mm-fosfora",
+            "mineralmesli"
+        ],
+        "image_keys": [
+            "kreboks-mineralmesli"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Superfosfāts 19%, 25 kg",
+                "url_key": "superfosfats-19-25-kg",
+                "short_description_html": "<p>Fosfora avots sakņu sistēmas attīstībai.</p>",
+                "description_html": "<p>Fosfora avots sakņu sistēmas attīstībai.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Superfosfāts 19%, 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Fosfora avots sakņu sistēmas attīstībai."
+            },
+            "eng": {
+                "name": "Superphosphate 19%, 25 kg",
+                "url_key": "superphosphate-19-25-kg-eng",
+                "short_description_html": "<p>Phosphorus source for root system development.</p>",
+                "description_html": "<p>Phosphorus source for root system development.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Superphosphate 19%, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Phosphorus source for root system development."
+            },
+            "de": {
+                "name": "Superphosphate 19%, 25 kg",
+                "url_key": "superphosphate-19-25-kg-de",
+                "short_description_html": "<p>Phosphorus source for root system development.</p>",
+                "description_html": "<p>Phosphorus source for root system development.</p>",
+                "meta_title": "Superphosphate 19%, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Phosphorus source for root system development."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1006",
+        "product_number": "PN-5006",
+        "price": 26.1,
+        "cost": 16.18,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": true,
+        "visible_individually": true,
+        "attribute_family_code": "mineralmesli",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "mm-kalija",
+            "mineralmesli"
+        ],
+        "image_keys": [
+            "kreboks-mineralmesli"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Kālija hlorīds 60%, 25 kg",
+                "url_key": "kalija-hlorids-60-25-kg",
+                "short_description_html": "<p>Kālija mēslojums ziemcietībai un ražas kvalitātei.</p>",
+                "description_html": "<p>Kālija mēslojums ziemcietībai un ražas kvalitātei.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Kālija hlorīds 60%, 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Kālija mēslojums ziemcietībai un ražas kvalitātei."
+            },
+            "eng": {
+                "name": "Potassium chloride 60%, 25 kg",
+                "url_key": "potassium-chloride-60-25-kg-eng",
+                "short_description_html": "<p>Potassium fertilizer for winter hardiness and quality.</p>",
+                "description_html": "<p>Potassium fertilizer for winter hardiness and quality.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Potassium chloride 60%, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Potassium fertilizer for winter hardiness and quality."
+            },
+            "de": {
+                "name": "Potassium chloride 60%, 25 kg",
+                "url_key": "potassium-chloride-60-25-kg-de",
+                "short_description_html": "<p>Potassium fertilizer for winter hardiness and quality.</p>",
+                "description_html": "<p>Potassium fertilizer for winter hardiness and quality.</p>",
+                "meta_title": "Potassium chloride 60%, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Potassium fertilizer for winter hardiness and quality."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1007",
+        "product_number": "PN-5007",
+        "price": 14.9,
+        "cost": 9.24,
+        "special_price": 13.11,
+        "special_price_from": "2026-05-10T21:53:17+00:00",
+        "special_price_to": "2026-05-27T21:53:17+00:00",
+        "is_new": true,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "mineralmesli",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "mm-mikro",
+            "mineralmesli"
+        ],
+        "image_keys": [
+            "kreboks-mineralmesli"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Mikroelementu maisījums FolTec, 1 l",
+                "url_key": "mikroelementu-maisijums-foltec-1-l",
+                "short_description_html": "<p>Lapu mēslojums ar borām, cinku un mangānu.</p>",
+                "description_html": "<p>Lapu mēslojums ar borām, cinku un mangānu.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Mikroelementu maisījums FolTec, 1 l",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Lapu mēslojums ar borām, cinku un mangānu."
+            },
+            "eng": {
+                "name": "FolTec micronutrient mix, 1 l",
+                "url_key": "foltec-micronutrient-mix-1-l-eng",
+                "short_description_html": "<p>Foliar fertilizer with boron, zinc and manganese.</p>",
+                "description_html": "<p>Foliar fertilizer with boron, zinc and manganese.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "FolTec micronutrient mix, 1 l",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Foliar fertilizer with boron, zinc and manganese."
+            },
+            "de": {
+                "name": "FolTec micronutrient mix, 1 l",
+                "url_key": "foltec-micronutrient-mix-1-l-de",
+                "short_description_html": "<p>Foliar fertilizer with boron, zinc and manganese.</p>",
+                "description_html": "<p>Foliar fertilizer with boron, zinc and manganese.</p>",
+                "meta_title": "FolTec micronutrient mix, 1 l",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Foliar fertilizer with boron, zinc and manganese."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1008",
+        "product_number": "PN-5008",
+        "price": 32.5,
+        "cost": 20.15,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "seklas",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "s-labibas",
+            "seklas"
+        ],
+        "image_keys": [
+            "kreboks-seklas"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Kviešu sēklas \"Skagen\" C1, 25 kg",
+                "url_key": "kviesu-seklas-skagen-c1-25-kg",
+                "short_description_html": "<p>Augstražīga ziemas kviešu šķirne ar labu ziemcietību.</p>",
+                "description_html": "<p>Augstražīga ziemas kviešu šķirne ar labu ziemcietību.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Kviešu sēklas \"Skagen\" C1, 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Augstražīga ziemas kviešu šķirne ar labu ziemcietību."
+            },
+            "eng": {
+                "name": "Wheat seeds \"Skagen\" C1, 25 kg",
+                "url_key": "wheat-seeds-skagen-c1-25-kg-eng",
+                "short_description_html": "<p>High-yielding winter wheat with good winter hardiness.</p>",
+                "description_html": "<p>High-yielding winter wheat with good winter hardiness.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Wheat seeds \"Skagen\" C1, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "High-yielding winter wheat with good winter hardiness."
+            },
+            "de": {
+                "name": "Wheat seeds \"Skagen\" C1, 25 kg",
+                "url_key": "wheat-seeds-skagen-c1-25-kg-de",
+                "short_description_html": "<p>High-yielding winter wheat with good winter hardiness.</p>",
+                "description_html": "<p>High-yielding winter wheat with good winter hardiness.</p>",
+                "meta_title": "Wheat seeds \"Skagen\" C1, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "High-yielding winter wheat with good winter hardiness."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1009",
+        "product_number": "PN-5009",
+        "price": 29.8,
+        "cost": 18.48,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "seklas",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "s-labibas",
+            "seklas"
+        ],
+        "image_keys": [
+            "kreboks-seklas"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Miežu sēklas \"Propino\", 25 kg",
+                "url_key": "miezu-seklas-propino-25-kg",
+                "short_description_html": "<p>Vasaras miežu šķirne alus un lopbarības ražošanai.</p>",
+                "description_html": "<p>Vasaras miežu šķirne alus un lopbarības ražošanai.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Miežu sēklas \"Propino\", 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Vasaras miežu šķirne alus un lopbarības ražošanai."
+            },
+            "eng": {
+                "name": "Barley seeds \"Propino\", 25 kg",
+                "url_key": "barley-seeds-propino-25-kg-eng",
+                "short_description_html": "<p>Spring barley variety for malting and feed.</p>",
+                "description_html": "<p>Spring barley variety for malting and feed.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Barley seeds \"Propino\", 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Spring barley variety for malting and feed."
+            },
+            "de": {
+                "name": "Barley seeds \"Propino\", 25 kg",
+                "url_key": "barley-seeds-propino-25-kg-de",
+                "short_description_html": "<p>Spring barley variety for malting and feed.</p>",
+                "description_html": "<p>Spring barley variety for malting and feed.</p>",
+                "meta_title": "Barley seeds \"Propino\", 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Spring barley variety for malting and feed."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1010",
+        "product_number": "PN-5010",
+        "price": 31.2,
+        "cost": 19.34,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": true,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "seklas",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "s-labibas",
+            "seklas"
+        ],
+        "image_keys": [
+            "kreboks-seklas"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Rudzu sēklas \"KWS Binntto\", 25 kg",
+                "url_key": "rudzu-seklas-kws-binntto-25-kg",
+                "short_description_html": "<p>Hibrīdrudzi ar izcilu ražu un slimību izturību.</p>",
+                "description_html": "<p>Hibrīdrudzi ar izcilu ražu un slimību izturību.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Rudzu sēklas \"KWS Binntto\", 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Hibrīdrudzi ar izcilu ražu un slimību izturību."
+            },
+            "eng": {
+                "name": "Rye seeds \"KWS Binntto\", 25 kg",
+                "url_key": "rye-seeds-kws-binntto-25-kg-eng",
+                "short_description_html": "<p>Hybrid rye with outstanding yield and disease resistance.</p>",
+                "description_html": "<p>Hybrid rye with outstanding yield and disease resistance.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Rye seeds \"KWS Binntto\", 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Hybrid rye with outstanding yield and disease resistance."
+            },
+            "de": {
+                "name": "Rye seeds \"KWS Binntto\", 25 kg",
+                "url_key": "rye-seeds-kws-binntto-25-kg-de",
+                "short_description_html": "<p>Hybrid rye with outstanding yield and disease resistance.</p>",
+                "description_html": "<p>Hybrid rye with outstanding yield and disease resistance.</p>",
+                "meta_title": "Rye seeds \"KWS Binntto\", 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Hybrid rye with outstanding yield and disease resistance."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1011",
+        "product_number": "PN-5011",
+        "price": 68,
+        "cost": 42.16,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": true,
+        "visible_individually": true,
+        "attribute_family_code": "seklas",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "s-ellas",
+            "seklas"
+        ],
+        "image_keys": [
+            "kreboks-seklas"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Ziemas rapša sēklas \"Exciter\" F1, 1,5 mln",
+                "url_key": "ziemas-rapsa-seklas-exciter-f1-15-mln",
+                "short_description_html": "<p>Hibrīds ar augstu eļļas saturu un sausuma izturību.</p>",
+                "description_html": "<p>Hibrīds ar augstu eļļas saturu un sausuma izturību.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Ziemas rapša sēklas \"Exciter\" F1, 1,5 mln",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Hibrīds ar augstu eļļas saturu un sausuma izturību."
+            },
+            "eng": {
+                "name": "Winter rapeseed \"Exciter\" F1, 1.5M seeds",
+                "url_key": "winter-rapeseed-exciter-f1-15m-seeds-eng",
+                "short_description_html": "<p>Hybrid with high oil content and drought tolerance.</p>",
+                "description_html": "<p>Hybrid with high oil content and drought tolerance.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Winter rapeseed \"Exciter\" F1, 1.5M seeds",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Hybrid with high oil content and drought tolerance."
+            },
+            "de": {
+                "name": "Winter rapeseed \"Exciter\" F1, 1.5M seeds",
+                "url_key": "winter-rapeseed-exciter-f1-15m-seeds-de",
+                "short_description_html": "<p>Hybrid with high oil content and drought tolerance.</p>",
+                "description_html": "<p>Hybrid with high oil content and drought tolerance.</p>",
+                "meta_title": "Winter rapeseed \"Exciter\" F1, 1.5M seeds",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Hybrid with high oil content and drought tolerance."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1012",
+        "product_number": "PN-5012",
+        "price": 12.5,
+        "cost": 7.75,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "seklas",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "s-zalaju",
+            "seklas"
+        ],
+        "image_keys": [
+            "kreboks-seklas"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Timotiņu sēklu maisījums, 10 kg",
+                "url_key": "timotinu-seklu-maisijums-10-kg",
+                "short_description_html": "<p>Zālāju maisījums ilggadīgām ganībām un siena pļavām.</p>",
+                "description_html": "<p>Zālāju maisījums ilggadīgām ganībām un siena pļavām.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Timotiņu sēklu maisījums, 10 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Zālāju maisījums ilggadīgām ganībām un siena pļavām."
+            },
+            "eng": {
+                "name": "Timothy grass seed mix, 10 kg",
+                "url_key": "timothy-grass-seed-mix-10-kg-eng",
+                "short_description_html": "<p>Grass mix for perennial pastures and hay meadows.</p>",
+                "description_html": "<p>Grass mix for perennial pastures and hay meadows.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Timothy grass seed mix, 10 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Grass mix for perennial pastures and hay meadows."
+            },
+            "de": {
+                "name": "Timothy grass seed mix, 10 kg",
+                "url_key": "timothy-grass-seed-mix-10-kg-de",
+                "short_description_html": "<p>Grass mix for perennial pastures and hay meadows.</p>",
+                "description_html": "<p>Grass mix for perennial pastures and hay meadows.</p>",
+                "meta_title": "Timothy grass seed mix, 10 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Grass mix for perennial pastures and hay meadows."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1013",
+        "product_number": "PN-5013",
+        "price": 3.8,
+        "cost": 2.36,
+        "special_price": 3.34,
+        "special_price_from": "2026-05-10T21:53:17+00:00",
+        "special_price_to": "2026-05-27T21:53:17+00:00",
+        "is_new": true,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "seklas",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "s-darzenu",
+            "seklas"
+        ],
+        "image_keys": [
+            "kreboks-seklas"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Sīpolu sēklas \"Sturon\", 250 g",
+                "url_key": "sipolu-seklas-sturon-250-g",
+                "short_description_html": "<p>Lielu sīpolu šķirne ar ilgu uzglabāšanas laiku.</p>",
+                "description_html": "<p>Lielu sīpolu šķirne ar ilgu uzglabāšanas laiku.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Sīpolu sēklas \"Sturon\", 250 g",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Lielu sīpolu šķirne ar ilgu uzglabāšanas laiku."
+            },
+            "eng": {
+                "name": "Onion seeds \"Sturon\", 250 g",
+                "url_key": "onion-seeds-sturon-250-g-eng",
+                "short_description_html": "<p>Large onion variety with long storage life.</p>",
+                "description_html": "<p>Large onion variety with long storage life.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Onion seeds \"Sturon\", 250 g",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Large onion variety with long storage life."
+            },
+            "de": {
+                "name": "Onion seeds \"Sturon\", 250 g",
+                "url_key": "onion-seeds-sturon-250-g-de",
+                "short_description_html": "<p>Large onion variety with long storage life.</p>",
+                "description_html": "<p>Large onion variety with long storage life.</p>",
+                "meta_title": "Onion seeds \"Sturon\", 250 g",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Large onion variety with long storage life."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1014",
+        "product_number": "PN-5014",
+        "price": 18.6,
+        "cost": 11.53,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "seklas",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "s-zalbaribas",
+            "seklas"
+        ],
+        "image_keys": [
+            "kreboks-seklas"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Sarkanā āboliņa sēklas, 5 kg",
+                "url_key": "sarkana-abolina-seklas-5-kg",
+                "short_description_html": "<p>Slāpekli fiksējošs āboliņš zaļmēslojumam.</p>",
+                "description_html": "<p>Slāpekli fiksējošs āboliņš zaļmēslojumam.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Sarkanā āboliņa sēklas, 5 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Slāpekli fiksējošs āboliņš zaļmēslojumam."
+            },
+            "eng": {
+                "name": "Red clover seeds, 5 kg",
+                "url_key": "red-clover-seeds-5-kg-eng",
+                "short_description_html": "<p>Nitrogen-fixing clover for green manure.</p>",
+                "description_html": "<p>Nitrogen-fixing clover for green manure.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Red clover seeds, 5 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Nitrogen-fixing clover for green manure."
+            },
+            "de": {
+                "name": "Red clover seeds, 5 kg",
+                "url_key": "red-clover-seeds-5-kg-de",
+                "short_description_html": "<p>Nitrogen-fixing clover for green manure.</p>",
+                "description_html": "<p>Nitrogen-fixing clover for green manure.</p>",
+                "meta_title": "Red clover seeds, 5 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Nitrogen-fixing clover for green manure."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1015",
+        "product_number": "PN-5015",
+        "price": 64,
+        "cost": 39.68,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "augu-aizsardziba",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "aa-herbicidi",
+            "augu-aizsardziba"
+        ],
+        "image_keys": [
+            "kreboks-augu-aizsardziba"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Roundup Flex herbicīds, 5 l",
+                "url_key": "roundup-flex-herbicids-5-l",
+                "short_description_html": "<p>Nespecifisks sistēmas herbicīds nezāļu iznīcināšanai.</p>",
+                "description_html": "<p>Nespecifisks sistēmas herbicīds nezāļu iznīcināšanai.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Roundup Flex herbicīds, 5 l",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Nespecifisks sistēmas herbicīds nezāļu iznīcināšanai."
+            },
+            "eng": {
+                "name": "Roundup Flex herbicide, 5 l",
+                "url_key": "roundup-flex-herbicide-5-l-eng",
+                "short_description_html": "<p>Non-selective systemic herbicide for weed control.</p>",
+                "description_html": "<p>Non-selective systemic herbicide for weed control.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Roundup Flex herbicide, 5 l",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Non-selective systemic herbicide for weed control."
+            },
+            "de": {
+                "name": "Roundup Flex herbicide, 5 l",
+                "url_key": "roundup-flex-herbicide-5-l-de",
+                "short_description_html": "<p>Non-selective systemic herbicide for weed control.</p>",
+                "description_html": "<p>Non-selective systemic herbicide for weed control.</p>",
+                "meta_title": "Roundup Flex herbicide, 5 l",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Non-selective systemic herbicide for weed control."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1016",
+        "product_number": "PN-5016",
+        "price": 48.5,
+        "cost": 30.07,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": true,
+        "is_featured": true,
+        "visible_individually": true,
+        "attribute_family_code": "augu-aizsardziba",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "aa-herbicidi",
+            "augu-aizsardziba"
+        ],
+        "image_keys": [
+            "kreboks-augu-aizsardziba"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Granstar Premia, 500 g",
+                "url_key": "granstar-premia-500-g",
+                "short_description_html": "<p>Selektīvs herbicīds labībām pret divdīgļlapu nezālēm.</p>",
+                "description_html": "<p>Selektīvs herbicīds labībām pret divdīgļlapu nezālēm.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Granstar Premia, 500 g",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Selektīvs herbicīds labībām pret divdīgļlapu nezālēm."
+            },
+            "eng": {
+                "name": "Granstar Premia, 500 g",
+                "url_key": "granstar-premia-500-g-eng",
+                "short_description_html": "<p>Selective cereal herbicide against broadleaf weeds.</p>",
+                "description_html": "<p>Selective cereal herbicide against broadleaf weeds.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Granstar Premia, 500 g",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Selective cereal herbicide against broadleaf weeds."
+            },
+            "de": {
+                "name": "Granstar Premia, 500 g",
+                "url_key": "granstar-premia-500-g-de",
+                "short_description_html": "<p>Selective cereal herbicide against broadleaf weeds.</p>",
+                "description_html": "<p>Selective cereal herbicide against broadleaf weeds.</p>",
+                "meta_title": "Granstar Premia, 500 g",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Selective cereal herbicide against broadleaf weeds."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1017",
+        "product_number": "PN-5017",
+        "price": 78.9,
+        "cost": 48.92,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "augu-aizsardziba",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "aa-fungicidi",
+            "augu-aizsardziba"
+        ],
+        "image_keys": [
+            "kreboks-augu-aizsardziba"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Prosaro 250 EC fungicīds, 5 l",
+                "url_key": "prosaro-250-ec-fungicids-5-l",
+                "short_description_html": "<p>Sistēmas fungicīds rūsas un miltrasas kontrolei.</p>",
+                "description_html": "<p>Sistēmas fungicīds rūsas un miltrasas kontrolei.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Prosaro 250 EC fungicīds, 5 l",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Sistēmas fungicīds rūsas un miltrasas kontrolei."
+            },
+            "eng": {
+                "name": "Prosaro 250 EC fungicide, 5 l",
+                "url_key": "prosaro-250-ec-fungicide-5-l-eng",
+                "short_description_html": "<p>Systemic fungicide for rust and mildew control.</p>",
+                "description_html": "<p>Systemic fungicide for rust and mildew control.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Prosaro 250 EC fungicide, 5 l",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Systemic fungicide for rust and mildew control."
+            },
+            "de": {
+                "name": "Prosaro 250 EC fungicide, 5 l",
+                "url_key": "prosaro-250-ec-fungicide-5-l-de",
+                "short_description_html": "<p>Systemic fungicide for rust and mildew control.</p>",
+                "description_html": "<p>Systemic fungicide for rust and mildew control.</p>",
+                "meta_title": "Prosaro 250 EC fungicide, 5 l",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Systemic fungicide for rust and mildew control."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1018",
+        "product_number": "PN-5018",
+        "price": 52,
+        "cost": 32.24,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "augu-aizsardziba",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "aa-insekticidi",
+            "augu-aizsardziba"
+        ],
+        "image_keys": [
+            "kreboks-augu-aizsardziba"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Karate Zeon 050 CS, 1 l",
+                "url_key": "karate-zeon-050-cs-1-l",
+                "short_description_html": "<p>Kontaktīgs insekticīds pret lapu blusām un tripšiem.</p>",
+                "description_html": "<p>Kontaktīgs insekticīds pret lapu blusām un tripšiem.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Karate Zeon 050 CS, 1 l",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Kontaktīgs insekticīds pret lapu blusām un tripšiem."
+            },
+            "eng": {
+                "name": "Karate Zeon 050 CS, 1 l",
+                "url_key": "karate-zeon-050-cs-1-l-eng",
+                "short_description_html": "<p>Contact insecticide for flea beetles and thrips.</p>",
+                "description_html": "<p>Contact insecticide for flea beetles and thrips.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Karate Zeon 050 CS, 1 l",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Contact insecticide for flea beetles and thrips."
+            },
+            "de": {
+                "name": "Karate Zeon 050 CS, 1 l",
+                "url_key": "karate-zeon-050-cs-1-l-de",
+                "short_description_html": "<p>Contact insecticide for flea beetles and thrips.</p>",
+                "description_html": "<p>Contact insecticide for flea beetles and thrips.</p>",
+                "meta_title": "Karate Zeon 050 CS, 1 l",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Contact insecticide for flea beetles and thrips."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1019",
+        "product_number": "PN-5019",
+        "price": 38,
+        "cost": 23.56,
+        "special_price": 33.44,
+        "special_price_from": "2026-05-10T21:53:17+00:00",
+        "special_price_to": "2026-05-27T21:53:17+00:00",
+        "is_new": true,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "augu-aizsardziba",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "aa-regulatori",
+            "augu-aizsardziba"
+        ],
+        "image_keys": [
+            "kreboks-augu-aizsardziba"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Moddus augšanas regulators, 5 l",
+                "url_key": "moddus-augsanas-regulators-5-l",
+                "short_description_html": "<p>Samazina stiebra augstumu un ielušanas risku.</p>",
+                "description_html": "<p>Samazina stiebra augstumu un ielušanas risku.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Moddus augšanas regulators, 5 l",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Samazina stiebra augstumu un ielušanas risku."
+            },
+            "eng": {
+                "name": "Moddus growth regulator, 5 l",
+                "url_key": "moddus-growth-regulator-5-l-eng",
+                "short_description_html": "<p>Reduces stem height and lodging risk.</p>",
+                "description_html": "<p>Reduces stem height and lodging risk.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Moddus growth regulator, 5 l",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Reduces stem height and lodging risk."
+            },
+            "de": {
+                "name": "Moddus growth regulator, 5 l",
+                "url_key": "moddus-growth-regulator-5-l-de",
+                "short_description_html": "<p>Reduces stem height and lodging risk.</p>",
+                "description_html": "<p>Reduces stem height and lodging risk.</p>",
+                "meta_title": "Moddus growth regulator, 5 l",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Reduces stem height and lodging risk."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1020",
+        "product_number": "PN-5020",
+        "price": 14.2,
+        "cost": 8.8,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "lopbariba",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "lb-liellopiem",
+            "lopbariba"
+        ],
+        "image_keys": [
+            "kreboks-lopbariba"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Govju lopbarības maisījums \"Premium\", 25 kg",
+                "url_key": "govju-lopbaribas-maisijums-premium-25-kg",
+                "short_description_html": "<p>Pilnvērtīga lopbarība piena govīm ar augstu proteīna saturu.</p>",
+                "description_html": "<p>Pilnvērtīga lopbarība piena govīm ar augstu proteīna saturu.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Govju lopbarības maisījums \"Premium\", 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Pilnvērtīga lopbarība piena govīm ar augstu proteīna saturu."
+            },
+            "eng": {
+                "name": "Cattle feed mix \"Premium\", 25 kg",
+                "url_key": "cattle-feed-mix-premium-25-kg-eng",
+                "short_description_html": "<p>Complete feed for dairy cows with high protein.</p>",
+                "description_html": "<p>Complete feed for dairy cows with high protein.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Cattle feed mix \"Premium\", 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Complete feed for dairy cows with high protein."
+            },
+            "de": {
+                "name": "Cattle feed mix \"Premium\", 25 kg",
+                "url_key": "cattle-feed-mix-premium-25-kg-de",
+                "short_description_html": "<p>Complete feed for dairy cows with high protein.</p>",
+                "description_html": "<p>Complete feed for dairy cows with high protein.</p>",
+                "meta_title": "Cattle feed mix \"Premium\", 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Complete feed for dairy cows with high protein."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1021",
+        "product_number": "PN-5021",
+        "price": 12.8,
+        "cost": 7.94,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": true,
+        "visible_individually": true,
+        "attribute_family_code": "lopbariba",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "lb-cukam",
+            "lopbariba"
+        ],
+        "image_keys": [
+            "kreboks-lopbariba"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Sivēnu stratera barība, 25 kg",
+                "url_key": "sivenu-stratera-bariba-25-kg",
+                "short_description_html": "<p>Granulēta barība sivēniem pirmajās dzīves nedēļās.</p>",
+                "description_html": "<p>Granulēta barība sivēniem pirmajās dzīves nedēļās.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Sivēnu stratera barība, 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Granulēta barība sivēniem pirmajās dzīves nedēļās."
+            },
+            "eng": {
+                "name": "Piglet starter feed, 25 kg",
+                "url_key": "piglet-starter-feed-25-kg-eng",
+                "short_description_html": "<p>Pelleted feed for piglets in first weeks.</p>",
+                "description_html": "<p>Pelleted feed for piglets in first weeks.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Piglet starter feed, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Pelleted feed for piglets in first weeks."
+            },
+            "de": {
+                "name": "Piglet starter feed, 25 kg",
+                "url_key": "piglet-starter-feed-25-kg-de",
+                "short_description_html": "<p>Pelleted feed for piglets in first weeks.</p>",
+                "description_html": "<p>Pelleted feed for piglets in first weeks.</p>",
+                "meta_title": "Piglet starter feed, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Pelleted feed for piglets in first weeks."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1022",
+        "product_number": "PN-5022",
+        "price": 9.9,
+        "cost": 6.14,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": true,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "lopbariba",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "lb-majputniem",
+            "lopbariba"
+        ],
+        "image_keys": [
+            "kreboks-lopbariba"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Vistu barība \"Dētāju\", 25 kg",
+                "url_key": "vistu-bariba-detaju-25-kg",
+                "short_description_html": "<p>Sabalansēta barība dējējvistām ar kalciju.</p>",
+                "description_html": "<p>Sabalansēta barība dējējvistām ar kalciju.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Vistu barība \"Dētāju\", 25 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Sabalansēta barība dējējvistām ar kalciju."
+            },
+            "eng": {
+                "name": "Layer hen feed, 25 kg",
+                "url_key": "layer-hen-feed-25-kg-eng",
+                "short_description_html": "<p>Balanced feed for laying hens with calcium.</p>",
+                "description_html": "<p>Balanced feed for laying hens with calcium.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Layer hen feed, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Balanced feed for laying hens with calcium."
+            },
+            "de": {
+                "name": "Layer hen feed, 25 kg",
+                "url_key": "layer-hen-feed-25-kg-de",
+                "short_description_html": "<p>Balanced feed for laying hens with calcium.</p>",
+                "description_html": "<p>Balanced feed for laying hens with calcium.</p>",
+                "meta_title": "Layer hen feed, 25 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Balanced feed for laying hens with calcium."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1023",
+        "product_number": "PN-5023",
+        "price": 22.5,
+        "cost": 13.95,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "lopbariba",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "lb-piedevas",
+            "lopbariba"
+        ],
+        "image_keys": [
+            "kreboks-lopbariba"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Minerālvielu piedeva \"VitaMix\", 10 kg",
+                "url_key": "mineralvielu-piedeva-vitamix-10-kg",
+                "short_description_html": "<p>Mikroelementi un vitamīni lopbarības bagātināšanai.</p>",
+                "description_html": "<p>Mikroelementi un vitamīni lopbarības bagātināšanai.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Minerālvielu piedeva \"VitaMix\", 10 kg",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Mikroelementi un vitamīni lopbarības bagātināšanai."
+            },
+            "eng": {
+                "name": "Mineral supplement \"VitaMix\", 10 kg",
+                "url_key": "mineral-supplement-vitamix-10-kg-eng",
+                "short_description_html": "<p>Micronutrients and vitamins for feed enrichment.</p>",
+                "description_html": "<p>Micronutrients and vitamins for feed enrichment.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Mineral supplement \"VitaMix\", 10 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Micronutrients and vitamins for feed enrichment."
+            },
+            "de": {
+                "name": "Mineral supplement \"VitaMix\", 10 kg",
+                "url_key": "mineral-supplement-vitamix-10-kg-de",
+                "short_description_html": "<p>Micronutrients and vitamins for feed enrichment.</p>",
+                "description_html": "<p>Micronutrients and vitamins for feed enrichment.</p>",
+                "meta_title": "Mineral supplement \"VitaMix\", 10 kg",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Micronutrients and vitamins for feed enrichment."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1024",
+        "product_number": "PN-5024",
+        "price": 12.8,
+        "cost": 7.94,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "tehnika",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "teh-rezerves",
+            "tehnika"
+        ],
+        "image_keys": [
+            "kreboks-tehnika"
+        ],
+        "translations": {
+            "lv": {
+                "name": "John Deere traktora eļļas filtrs RE509672",
+                "url_key": "john-deere-traktora-ellas-filtrs-re509672",
+                "short_description_html": "<p>Oriģinālais eļļas filtrs 6R sērijas traktoriem.</p>",
+                "description_html": "<p>Oriģinālais eļļas filtrs 6R sērijas traktoriem.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "John Deere traktora eļļas filtrs RE509672",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Oriģinālais eļļas filtrs 6R sērijas traktoriem."
+            },
+            "eng": {
+                "name": "John Deere oil filter RE509672",
+                "url_key": "john-deere-oil-filter-re509672-eng",
+                "short_description_html": "<p>Original oil filter for 6R series tractors.</p>",
+                "description_html": "<p>Original oil filter for 6R series tractors.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "John Deere oil filter RE509672",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Original oil filter for 6R series tractors."
+            },
+            "de": {
+                "name": "John Deere oil filter RE509672",
+                "url_key": "john-deere-oil-filter-re509672-de",
+                "short_description_html": "<p>Original oil filter for 6R series tractors.</p>",
+                "description_html": "<p>Original oil filter for 6R series tractors.</p>",
+                "meta_title": "John Deere oil filter RE509672",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Original oil filter for 6R series tractors."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1025",
+        "product_number": "PN-5025",
+        "price": 48,
+        "cost": 29.76,
+        "special_price": 42.24,
+        "special_price_from": "2026-05-10T21:53:17+00:00",
+        "special_price_to": "2026-05-27T21:53:17+00:00",
+        "is_new": true,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "tehnika",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "teh-rezerves",
+            "tehnika"
+        ],
+        "image_keys": [
+            "kreboks-tehnika"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Lemesa plāksne, 40 cm, rūdīts tērauds",
+                "url_key": "lemesa-plaksne-40-cm-rudits-terauds",
+                "short_description_html": "<p>Nomaināma arkla daļa smagām augsnēm.</p>",
+                "description_html": "<p>Nomaināma arkla daļa smagām augsnēm.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Lemesa plāksne, 40 cm, rūdīts tērauds",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Nomaināma arkla daļa smagām augsnēm."
+            },
+            "eng": {
+                "name": "Plough share, 40 cm, hardened steel",
+                "url_key": "plough-share-40-cm-hardened-steel-eng",
+                "short_description_html": "<p>Replaceable plough share for heavy soils.</p>",
+                "description_html": "<p>Replaceable plough share for heavy soils.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Plough share, 40 cm, hardened steel",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Replaceable plough share for heavy soils."
+            },
+            "de": {
+                "name": "Plough share, 40 cm, hardened steel",
+                "url_key": "plough-share-40-cm-hardened-steel-de",
+                "short_description_html": "<p>Replaceable plough share for heavy soils.</p>",
+                "description_html": "<p>Replaceable plough share for heavy soils.</p>",
+                "meta_title": "Plough share, 40 cm, hardened steel",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Replaceable plough share for heavy soils."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1026",
+        "product_number": "PN-5026",
+        "price": 1850,
+        "cost": 1147,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": true,
+        "visible_individually": true,
+        "attribute_family_code": "tehnika",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "teh-sejmasinas",
+            "tehnika"
+        ],
+        "image_keys": [
+            "kreboks-tehnika"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Väderstad sējmašīnas disks, komplekts",
+                "url_key": "vaderstad-sejmasinas-disks-komplekts",
+                "short_description_html": "<p>Pilns disku komplekts Rapid sērijas sējmašīnām.</p>",
+                "description_html": "<p>Pilns disku komplekts Rapid sērijas sējmašīnām.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Väderstad sējmašīnas disks, komplekts",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Pilns disku komplekts Rapid sērijas sējmašīnām."
+            },
+            "eng": {
+                "name": "Väderstad seeder disc set",
+                "url_key": "vaderstad-seeder-disc-set-eng",
+                "short_description_html": "<p>Complete disc set for Rapid series seeders.</p>",
+                "description_html": "<p>Complete disc set for Rapid series seeders.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Väderstad seeder disc set",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Complete disc set for Rapid series seeders."
+            },
+            "de": {
+                "name": "Väderstad seeder disc set",
+                "url_key": "vaderstad-seeder-disc-set-de",
+                "short_description_html": "<p>Complete disc set for Rapid series seeders.</p>",
+                "description_html": "<p>Complete disc set for Rapid series seeders.</p>",
+                "meta_title": "Väderstad seeder disc set",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Complete disc set for Rapid series seeders."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1027",
+        "product_number": "PN-5027",
+        "price": 28,
+        "cost": 17.36,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "inventars",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "inv-instrumenti",
+            "inventars"
+        ],
+        "image_keys": [
+            "kreboks-inventars"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Gumijas zābaki \"Dunlop Purofort\", izm. 44",
+                "url_key": "gumijas-zabaki-dunlop-purofort-izm-44",
+                "short_description_html": "<p>Siltināti darba zābaki visām gadalaikiem.</p>",
+                "description_html": "<p>Siltināti darba zābaki visām gadalaikiem.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Gumijas zābaki \"Dunlop Purofort\", izm. 44",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Siltināti darba zābaki visām gadalaikiem."
+            },
+            "eng": {
+                "name": "Rubber boots \"Dunlop Purofort\", size 44",
+                "url_key": "rubber-boots-dunlop-purofort-size-44-eng",
+                "short_description_html": "<p>Insulated work boots for all seasons.</p>",
+                "description_html": "<p>Insulated work boots for all seasons.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Rubber boots \"Dunlop Purofort\", size 44",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Insulated work boots for all seasons."
+            },
+            "de": {
+                "name": "Rubber boots \"Dunlop Purofort\", size 44",
+                "url_key": "rubber-boots-dunlop-purofort-size-44-de",
+                "short_description_html": "<p>Insulated work boots for all seasons.</p>",
+                "description_html": "<p>Insulated work boots for all seasons.</p>",
+                "meta_title": "Rubber boots \"Dunlop Purofort\", size 44",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Insulated work boots for all seasons."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1028",
+        "product_number": "PN-5028",
+        "price": 42.5,
+        "cost": 26.35,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": true,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "inventars",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "inv-apgerbs",
+            "inventars"
+        ],
+        "image_keys": [
+            "kreboks-inventars"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Darba kombinezons \"Blåkläder\", izm. L",
+                "url_key": "darba-kombinezons-blaklader-izm-l",
+                "short_description_html": "<p>Izturīgs darba apģērbs ar pastiprinātām vietām.</p>",
+                "description_html": "<p>Izturīgs darba apģērbs ar pastiprinātām vietām.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Darba kombinezons \"Blåkläder\", izm. L",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Izturīgs darba apģērbs ar pastiprinātām vietām."
+            },
+            "eng": {
+                "name": "Workwear coverall \"Blåkläder\", size L",
+                "url_key": "workwear-coverall-blaklader-size-l-eng",
+                "short_description_html": "<p>Durable workwear with reinforced zones.</p>",
+                "description_html": "<p>Durable workwear with reinforced zones.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Workwear coverall \"Blåkläder\", size L",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Durable workwear with reinforced zones."
+            },
+            "de": {
+                "name": "Workwear coverall \"Blåkläder\", size L",
+                "url_key": "workwear-coverall-blaklader-size-l-de",
+                "short_description_html": "<p>Durable workwear with reinforced zones.</p>",
+                "description_html": "<p>Durable workwear with reinforced zones.</p>",
+                "meta_title": "Workwear coverall \"Blåkläder\", size L",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Durable workwear with reinforced zones."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1029",
+        "product_number": "PN-5029",
+        "price": 8.9,
+        "cost": 5.52,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "inventars",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "inv-ial",
+            "inventars"
+        ],
+        "image_keys": [
+            "kreboks-inventars"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Ķīmiski izturīgs respirators 3M 6200",
+                "url_key": "kimiski-izturigs-respirators-3m-6200",
+                "short_description_html": "<p>Pusmaska ar maināmiem filtriem ķimikāliju darbam.</p>",
+                "description_html": "<p>Pusmaska ar maināmiem filtriem ķimikāliju darbam.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Ķīmiski izturīgs respirators 3M 6200",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Pusmaska ar maināmiem filtriem ķimikāliju darbam."
+            },
+            "eng": {
+                "name": "3M 6200 half mask respirator",
+                "url_key": "3m-6200-half-mask-respirator-eng",
+                "short_description_html": "<p>Half mask with replaceable filters for chemical work.</p>",
+                "description_html": "<p>Half mask with replaceable filters for chemical work.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "3M 6200 half mask respirator",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Half mask with replaceable filters for chemical work."
+            },
+            "de": {
+                "name": "3M 6200 half mask respirator",
+                "url_key": "3m-6200-half-mask-respirator-de",
+                "short_description_html": "<p>Half mask with replaceable filters for chemical work.</p>",
+                "description_html": "<p>Half mask with replaceable filters for chemical work.</p>",
+                "meta_title": "3M 6200 half mask respirator",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Half mask with replaceable filters for chemical work."
+            }
+        }
+    },
+    {
+        "sku": "KRB-1030",
+        "product_number": "PN-5030",
+        "price": 18.4,
+        "cost": 11.41,
+        "special_price": null,
+        "special_price_from": null,
+        "special_price_to": null,
+        "is_new": false,
+        "is_featured": false,
+        "visible_individually": true,
+        "attribute_family_code": "inventars",
+        "tax_category_code": "standard-21",
+        "category_slugs": [
+            "inv-instrumenti",
+            "inventars"
+        ],
+        "image_keys": [
+            "kreboks-inventars"
+        ],
+        "translations": {
+            "lv": {
+                "name": "Rokas dakšas ar koka kātu, 4 zari",
+                "url_key": "rokas-daksas-ar-koka-katu-4-zari",
+                "short_description_html": "<p>Klasiskās rokas dakšas kūtsmēslu un siena pārvietošanai.</p>",
+                "description_html": "<p>Klasiskās rokas dakšas kūtsmēslu un siena pārvietošanai.</p><p>Piegāde visā Latvijā 1–3 darba dienās. Līgumklientiem īpašas cenas.</p>",
+                "meta_title": "Rokas dakšas ar koka kātu, 4 zari",
+                "meta_keywords": "lauksaimnieciba,kreboks",
+                "meta_description": "Klasiskās rokas dakšas kūtsmēslu un siena pārvietošanai."
+            },
+            "eng": {
+                "name": "Pitchfork with wooden handle, 4 tines",
+                "url_key": "pitchfork-with-wooden-handle-4-tines-eng",
+                "short_description_html": "<p>Classic pitchfork for manure and hay handling.</p>",
+                "description_html": "<p>Classic pitchfork for manure and hay handling.</p><p>Delivery across Latvia within 1–3 business days. Contract clients receive special pricing.</p>",
+                "meta_title": "Pitchfork with wooden handle, 4 tines",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Classic pitchfork for manure and hay handling."
+            },
+            "de": {
+                "name": "Pitchfork with wooden handle, 4 tines",
+                "url_key": "pitchfork-with-wooden-handle-4-tines-de",
+                "short_description_html": "<p>Classic pitchfork for manure and hay handling.</p>",
+                "description_html": "<p>Classic pitchfork for manure and hay handling.</p>",
+                "meta_title": "Pitchfork with wooden handle, 4 tines",
+                "meta_keywords": "agriculture,kreboks",
+                "meta_description": "Classic pitchfork for manure and hay handling."
+            }
+        }
+    }
+]

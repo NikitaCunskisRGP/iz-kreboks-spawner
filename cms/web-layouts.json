@@ -1,0 +1,68 @@
+[
+    {
+        "slug": "slot-layout",
+        "name": "Slot Layout",
+        "structure": [
+            {
+                "type": "css",
+                "component_name": "slot-style"
+            },
+            {
+                "type": "content",
+                "component_name": "web-layout-slot"
+            },
+            {
+                "type": "content",
+                "component_name": "slot-nav"
+            }
+        ]
+    },
+    {
+        "slug": "cart-layout",
+        "name": "Cart Layout",
+        "structure": [
+            {
+                "type": "css",
+                "component_name": "cart-style"
+            },
+            {
+                "type": "css",
+                "component_name": "slot-cart"
+            },
+            {
+                "type": "css",
+                "component_name": "slot-chat"
+            },
+            {
+                "type": "content",
+                "component_name": "cart-layout"
+            },
+            {
+                "type": "content",
+                "component_name": "cart-page-card"
+            },
+            {
+                "type": "content",
+                "component_name": "cart-page-wrapper"
+            }
+        ]
+    },
+    {
+        "slug": "orders-layout",
+        "name": "Orders Layout",
+        "structure": [
+            {
+                "type": "css",
+                "component_name": "orders-style"
+            },
+            {
+                "type": "content",
+                "component_name": "orders-layout"
+            },
+            {
+                "type": "content",
+                "component_name": "orders-card"
+            }
+        ]
+    }
+]

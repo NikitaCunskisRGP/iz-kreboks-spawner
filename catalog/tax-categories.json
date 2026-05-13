@@ -1,0 +1,26 @@
+[
+    {
+        "code": "standard-21",
+        "name": "Standard 21%",
+        "description": "Latvian standard VAT 21%.",
+        "rates": [
+            {
+                "name": "LV VAT 21%",
+                "country": "LV",
+                "rate": 21
+            }
+        ]
+    },
+    {
+        "code": "reduced-12",
+        "name": "Reduced 12%",
+        "description": "Latvian reduced VAT 12%.",
+        "rates": [
+            {
+                "name": "LV VAT 12%",
+                "country": "LV",
+                "rate": 12
+            }
+        ]
+    }
+]

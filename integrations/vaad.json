@@ -1,0 +1,23 @@
+{
+    "enabled": true,
+    "base_url": "http://backend-http/api/mock/vaad",
+    "oauth": {
+        "token_url": "http://backend-http/api/mock/vaad/connect/token"
+    },
+    "product_mapping": [
+        {
+            "sku": "TEST-VAAD",
+            "target": "resource",
+            "payload": {
+                "source": "kreboks_spawner"
+            }
+        },
+        {
+            "sku": "TEST-VAAD-ACT",
+            "target": "activities",
+            "payload": {
+                "source": "kreboks_spawner"
+            }
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "enabled": true,
+    "base_url": "http://backend-http/api/mock/lad",
+    "settings": {
+        "lad_client_id": "kreboks-demo"
+    }
+}

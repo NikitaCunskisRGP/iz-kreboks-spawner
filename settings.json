@@ -1,0 +1,6 @@
+{
+    "has_cart": "1",
+    "strict_checkout_validation": "1",
+    "client_token_ttl_days": "30",
+    "placeholder_data_ids": ""
+}

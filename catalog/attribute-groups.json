@@ -1,0 +1,161 @@
+[
+    {
+        "code": "mineralmesli-commercial",
+        "name": "Commercial info",
+        "family_code": "mineralmesli",
+        "column": 1,
+        "position": 0,
+        "attribute_codes": [
+            "brand",
+            "country",
+            "packaging",
+            "net_weight",
+            "unit",
+            "warranty"
+        ]
+    },
+    {
+        "code": "mineralmesli-technical",
+        "name": "Technical",
+        "family_code": "mineralmesli",
+        "column": 1,
+        "position": 1,
+        "attribute_codes": [
+            "npk_formula",
+            "composition",
+            "dosage",
+            "application_time"
+        ]
+    },
+    {
+        "code": "seklas-commercial",
+        "name": "Commercial info",
+        "family_code": "seklas",
+        "column": 1,
+        "position": 0,
+        "attribute_codes": [
+            "brand",
+            "country",
+            "packaging",
+            "net_weight",
+            "unit",
+            "warranty"
+        ]
+    },
+    {
+        "code": "seklas-agronomic",
+        "name": "Agronomic data",
+        "family_code": "seklas",
+        "column": 1,
+        "position": 1,
+        "attribute_codes": [
+            "seed_type",
+            "germination_rate",
+            "sowing_rate",
+            "application_time"
+        ]
+    },
+    {
+        "code": "augu-aizsardziba-commercial",
+        "name": "Commercial info",
+        "family_code": "augu-aizsardziba",
+        "column": 1,
+        "position": 0,
+        "attribute_codes": [
+            "brand",
+            "country",
+            "packaging",
+            "net_weight",
+            "unit",
+            "warranty"
+        ]
+    },
+    {
+        "code": "augu-aizsardziba-technical",
+        "name": "Active substances",
+        "family_code": "augu-aizsardziba",
+        "column": 1,
+        "position": 1,
+        "attribute_codes": [
+            "active_substance",
+            "dosage",
+            "application_time",
+            "safety_class"
+        ]
+    },
+    {
+        "code": "lopbariba-commercial",
+        "name": "Commercial info",
+        "family_code": "lopbariba",
+        "column": 1,
+        "position": 0,
+        "attribute_codes": [
+            "brand",
+            "country",
+            "packaging",
+            "net_weight",
+            "unit"
+        ]
+    },
+    {
+        "code": "lopbariba-nutrition",
+        "name": "Nutrition",
+        "family_code": "lopbariba",
+        "column": 1,
+        "position": 1,
+        "attribute_codes": [
+            "composition",
+            "protein_content"
+        ]
+    },
+    {
+        "code": "tehnika-commercial",
+        "name": "Commercial info",
+        "family_code": "tehnika",
+        "column": 1,
+        "position": 0,
+        "attribute_codes": [
+            "brand",
+            "country",
+            "warranty"
+        ]
+    },
+    {
+        "code": "tehnika-technical",
+        "name": "Technical",
+        "family_code": "tehnika",
+        "column": 1,
+        "position": 1,
+        "attribute_codes": [
+            "part_number",
+            "compatible_with",
+            "material",
+            "size"
+        ]
+    },
+    {
+        "code": "inventars-commercial",
+        "name": "Commercial info",
+        "family_code": "inventars",
+        "column": 1,
+        "position": 0,
+        "attribute_codes": [
+            "brand",
+            "country",
+            "packaging",
+            "warranty"
+        ]
+    },
+    {
+        "code": "inventars-physical",
+        "name": "Physical",
+        "family_code": "inventars",
+        "column": 1,
+        "position": 1,
+        "attribute_codes": [
+            "size",
+            "material",
+            "safety_class"
+        ]
+    }
+]

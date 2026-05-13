@@ -1,0 +1,382 @@
+[
+    {
+        "code": "brand",
+        "name": "Brand",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": true,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Ražotājs"
+            },
+            "eng": {
+                "label": "Brand"
+            },
+            "de": {
+                "label": "Brand"
+            }
+        }
+    },
+    {
+        "code": "country",
+        "name": "Country of origin",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": true,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Izcelsmes valsts"
+            },
+            "eng": {
+                "label": "Country of origin"
+            },
+            "de": {
+                "label": "Country of origin"
+            }
+        }
+    },
+    {
+        "code": "packaging",
+        "name": "Packaging",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Iepakojums"
+            },
+            "eng": {
+                "label": "Packaging"
+            },
+            "de": {
+                "label": "Packaging"
+            }
+        }
+    },
+    {
+        "code": "net_weight",
+        "name": "Net weight",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Neto svars"
+            },
+            "eng": {
+                "label": "Net weight"
+            },
+            "de": {
+                "label": "Net weight"
+            }
+        }
+    },
+    {
+        "code": "unit",
+        "name": "Unit",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Mērvienība"
+            },
+            "eng": {
+                "label": "Unit"
+            },
+            "de": {
+                "label": "Unit"
+            }
+        }
+    },
+    {
+        "code": "warranty",
+        "name": "Warranty",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Garantija"
+            },
+            "eng": {
+                "label": "Warranty"
+            },
+            "de": {
+                "label": "Warranty"
+            }
+        }
+    },
+    {
+        "code": "composition",
+        "name": "Composition",
+        "type": "textarea",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Sastāvs"
+            },
+            "eng": {
+                "label": "Composition"
+            },
+            "de": {
+                "label": "Composition"
+            }
+        }
+    },
+    {
+        "code": "npk_formula",
+        "name": "NPK formula",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "NPK formula"
+            },
+            "eng": {
+                "label": "NPK formula"
+            },
+            "de": {
+                "label": "NPK formula"
+            }
+        }
+    },
+    {
+        "code": "active_substance",
+        "name": "Active substance",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Aktīvā viela"
+            },
+            "eng": {
+                "label": "Active substance"
+            },
+            "de": {
+                "label": "Active substance"
+            }
+        }
+    },
+    {
+        "code": "dosage",
+        "name": "Application dosage",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Lietošanas deva"
+            },
+            "eng": {
+                "label": "Application dosage"
+            },
+            "de": {
+                "label": "Application dosage"
+            }
+        }
+    },
+    {
+        "code": "application_time",
+        "name": "Application timing",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Lietošanas laiks"
+            },
+            "eng": {
+                "label": "Application timing"
+            },
+            "de": {
+                "label": "Application timing"
+            }
+        }
+    },
+    {
+        "code": "safety_class",
+        "name": "Safety class",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": true,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Bīstamības klase"
+            },
+            "eng": {
+                "label": "Safety class"
+            },
+            "de": {
+                "label": "Safety class"
+            }
+        }
+    },
+    {
+        "code": "seed_type",
+        "name": "Seed type",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": true,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Sēklu tips"
+            },
+            "eng": {
+                "label": "Seed type"
+            },
+            "de": {
+                "label": "Seed type"
+            }
+        }
+    },
+    {
+        "code": "germination_rate",
+        "name": "Germination rate",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Dīdzības spēja"
+            },
+            "eng": {
+                "label": "Germination rate"
+            },
+            "de": {
+                "label": "Germination rate"
+            }
+        }
+    },
+    {
+        "code": "sowing_rate",
+        "name": "Sowing rate",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Izsēja uz hektāru"
+            },
+            "eng": {
+                "label": "Sowing rate"
+            },
+            "de": {
+                "label": "Sowing rate"
+            }
+        }
+    },
+    {
+        "code": "compatible_with",
+        "name": "Compatible with",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Savietojams ar"
+            },
+            "eng": {
+                "label": "Compatible with"
+            },
+            "de": {
+                "label": "Compatible with"
+            }
+        }
+    },
+    {
+        "code": "part_number",
+        "name": "Part number",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Detaļas numurs"
+            },
+            "eng": {
+                "label": "Part number"
+            },
+            "de": {
+                "label": "Part number"
+            }
+        }
+    },
+    {
+        "code": "protein_content",
+        "name": "Protein content",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Proteīna saturs"
+            },
+            "eng": {
+                "label": "Protein content"
+            },
+            "de": {
+                "label": "Protein content"
+            }
+        }
+    },
+    {
+        "code": "size",
+        "name": "Size",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Izmērs"
+            },
+            "eng": {
+                "label": "Size"
+            },
+            "de": {
+                "label": "Size"
+            }
+        }
+    },
+    {
+        "code": "material",
+        "name": "Material",
+        "type": "text",
+        "visible_on_frontend": true,
+        "use_in_layered_navigation": false,
+        "is_comparable": true,
+        "translations": {
+            "lv": {
+                "label": "Materiāls"
+            },
+            "eng": {
+                "label": "Material"
+            },
+            "de": {
+                "label": "Material"
+            }
+        }
+    }
+]

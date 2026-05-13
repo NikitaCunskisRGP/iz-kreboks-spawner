@@ -1,0 +1,24 @@
+<li class="cart-item">
+  <div class="cart-item-image">
+    <img src="{{image}}" alt="{{name}}" onerror="this.style.visibility='hidden'" />
+  </div>
+
+  <div class="cart-item-body">
+    <div class="cart-item-main">
+      <div class="cart-item-title">{{name}}</div>
+      <div class="cart-item-prices">
+        <span class="cart-item-price">{{price}}</span>
+        <span class="cart-item-price-old">{{discountedPrice}}</span>
+      </div>
+    </div>
+
+    <div class="cart-item-controls">
+      <div class="cart-qty">
+        <button type="button" data-cart-action="remove" data-cart-id="{{id}}" aria-label="Samazināt">−</button>
+        <span class="cart-qty-value">{{quantity}}</span>
+        <button type="button" data-cart-action="add" data-cart-id="{{id}}" aria-label="Palielināt">+</button>
+      </div>
+      <button class="cart-remove" type="button" data-cart-action="remove" data-cart-id="{{id}}" data-cart-qty="{{quantity}}">Noņemt</button>
+    </div>
+  </div>
+</li>

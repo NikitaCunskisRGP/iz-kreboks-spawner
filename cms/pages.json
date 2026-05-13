@@ -1,0 +1,68 @@
+[
+    {
+        "slug": "home",
+        "title": "Home",
+        "content": [],
+        "web_layout_slug": "slot-layout",
+        "is_homepage": true,
+        "translations": {
+            "lv": {
+                "title": "Sākums",
+                "meta_description": "Kreboks — lauksaimniecības preces."
+            },
+            "eng": {
+                "title": "Home",
+                "meta_description": "Kreboks — agricultural goods."
+            }
+        }
+    },
+    {
+        "slug": "catalog",
+        "title": "Catalog",
+        "content": [],
+        "web_layout_slug": "slot-layout",
+        "translations": []
+    },
+    {
+        "slug": "product-detail",
+        "title": "Product",
+        "content": [],
+        "web_layout_slug": "slot-layout",
+        "translations": []
+    },
+    {
+        "slug": "cart",
+        "title": "Cart",
+        "content": [],
+        "web_layout_slug": "cart-layout",
+        "translations": []
+    },
+    {
+        "slug": "orders",
+        "title": "Orders",
+        "content": [],
+        "web_layout_slug": "orders-layout",
+        "translations": []
+    },
+    {
+        "slug": "login",
+        "title": "Login",
+        "content": [],
+        "web_layout_slug": "slot-layout",
+        "translations": []
+    },
+    {
+        "slug": "register",
+        "title": "Register",
+        "content": [],
+        "web_layout_slug": "slot-layout",
+        "translations": []
+    },
+    {
+        "slug": "reset-password",
+        "title": "Reset password",
+        "content": [],
+        "web_layout_slug": "slot-layout",
+        "translations": []
+    }
+]

@@ -1,0 +1,46 @@
+<div class="cart-page">
+  <div class="cart-page__head">
+    <h1 class="cart-page__title">Tavs grozs</h1>
+    <p class="cart-page__meta">
+      <strong data-cart-bind="count">0</strong>
+      preces · kopā
+      <strong data-cart-bind="total">0.00</strong> €
+    </p>
+  </div>
+
+  <section class="cart-panel" role="region" aria-label="Grozs">
+    <header class="cart-header">
+      <div>
+        <p class="cart-title">Pārbaudi produktus pirms apmaksas</p>
+      </div>
+    </header>
+
+    <ul class="cart-items">{{SLOT}}</ul>
+
+    {{__empty}}
+
+    <footer class="cart-footer" data-cart-visibility="filled">
+      <div class="cart-totals">
+        <div class="cart-total-row">
+          <span>Starpsumma</span>
+          <strong data-cart-bind="subtotal">0.00</strong>
+        </div>
+        <div class="cart-total-row">
+          <span>Atlaide</span>
+          <strong data-cart-bind="discounted_total">0.00</strong>
+        </div>
+        <div class="cart-total-row cart-total-main">
+          <span>Kopā</span>
+          <strong data-cart-bind="total">0.00</strong>
+        </div>
+      </div>
+
+      <div class="cart-actions">
+        <button class="cart-clear" type="button" data-cart-action="clear">Notīrīt</button>
+        <button class="cart-checkout cart-auth-user" type="button" data-cart-action="checkout">Apmaksāt</button>
+        <a class="cart-login cart-auth-guest" href="/login">Ielogoties</a>
+        <a class="cart-register cart-auth-guest" href="/register">Reģistrēties</a>
+      </div>
+    </footer>
+  </section>
+</div>

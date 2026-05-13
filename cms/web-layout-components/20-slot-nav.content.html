@@ -1,0 +1,38 @@
+<header class="kbx-nav">
+  <div class="kbx-nav__inner">
+    <a class="kbx-nav__logo" href="/">
+      <span class="kbx-nav__logo-mark">K</span>
+      <span>Kreboks</span>
+    </a>
+    <nav class="kbx-nav__menu">
+      <a href="/catalog">Katalogs</a>
+      <a href="/catalog?category=mineralmesli">Minerālmēsli</a>
+      <a href="/catalog?category=seklas">Sēklas</a>
+      <a href="/catalog?category=augu-aizsardziba">Augu aizsardzība</a>
+      <a href="/catalog?category=tehnika">Tehnika</a>
+    </nav>
+    <div class="kbx-nav__auth">
+      <div class="kbx-chat-wrap">
+        <button class="kbx-chat-btn" type="button" data-chat-action="toggle" aria-label="Atvērt čatu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span class="kbx-chat-btn__label">Čats</span>
+        </button>
+        <div class="kbx-chat-slot" data-slot="chat"></div>
+      </div>
+      <div class="kbx-cart-wrap">
+        <button class="kbx-cart-btn" type="button" data-cart-action="toggle" aria-label="Atvērt grozu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6 5 3H2"/></svg>
+          <span class="kbx-cart-btn__label">Grozs</span>
+          <span class="kbx-cart-btn__count" data-cart-bind="count">0</span>
+        </button>
+        <div class="kbx-cart-slot" data-slot="cart"></div>
+      </div>
+      <a href="/login" class="kbx-btn kbx-btn--ghost kbx-btn--sm kbx-nav__auth-guest">Ielogoties</a>
+      <a href="/register" class="kbx-btn kbx-btn--primary kbx-btn--sm kbx-nav__auth-guest">Reģistrēties</a>
+      <button onclick="openClientProfile()" class="kbx-btn kbx-btn--ghost kbx-btn--sm kbx-nav__auth-user">Mans profils</button>
+      <a href="/orders/active" class="kbx-btn kbx-btn--ghost kbx-btn--sm kbx-nav__auth-user">Pasūtījumi</a>
+      <button onclick="clientLogout()" class="kbx-btn kbx-btn--secondary kbx-btn--sm kbx-nav__auth-user">Iziet</button>
+    </div>
+  </div>
+</header>
+{{SLOT}}

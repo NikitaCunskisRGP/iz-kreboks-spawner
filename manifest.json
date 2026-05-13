@@ -1,0 +1,95 @@
+{
+    "spawner_contract_version": "1.0",
+    "project": {
+        "slug": "kreboks",
+        "name": "KREBOKS (AS AgroPlatforma)",
+        "version": "1.0.0",
+        "fluss_min_version": "0.90"
+    },
+    "steps": [
+        {
+            "name": "locales",
+            "file": "locales.json"
+        },
+        {
+            "name": "branding-company",
+            "file": "branding/company-info.json"
+        },
+        {
+            "name": "branding-pwi",
+            "file": "branding/public-website-information.json"
+        },
+        {
+            "name": "settings",
+            "file": "settings.json"
+        },
+        {
+            "name": "roles",
+            "file": "access/roles.json"
+        },
+        {
+            "name": "users",
+            "file": "access/users.json",
+            "optional": true
+        },
+        {
+            "name": "tax-categories",
+            "file": "catalog/tax-categories.json"
+        },
+        {
+            "name": "attributes",
+            "file": "catalog/attributes.json"
+        },
+        {
+            "name": "attribute-families",
+            "file": "catalog/attribute-families.json"
+        },
+        {
+            "name": "attribute-groups",
+            "file": "catalog/attribute-groups.json"
+        },
+        {
+            "name": "categories",
+            "file": "catalog/categories.json"
+        },
+        {
+            "name": "products",
+            "file": "catalog/products.json",
+            "assets_dir": "images/"
+        },
+        {
+            "name": "web-layout-components",
+            "dir": "cms/web-layout-components/"
+        },
+        {
+            "name": "web-layouts",
+            "file": "cms/web-layouts.json"
+        },
+        {
+            "name": "forms",
+            "file": "cms/forms.json"
+        },
+        {
+            "name": "pages",
+            "file": "cms/pages.json"
+        },
+        {
+            "name": "payments",
+            "file": "payments/gateways.json"
+        },
+        {
+            "name": "order-lifecycle",
+            "file": "orders/lifecycle.json"
+        },
+        {
+            "name": "integrations-lad",
+            "file": "integrations/lad.json",
+            "optional": true
+        },
+        {
+            "name": "integrations-vaad",
+            "file": "integrations/vaad.json",
+            "optional": true
+        }
+    ]
+}

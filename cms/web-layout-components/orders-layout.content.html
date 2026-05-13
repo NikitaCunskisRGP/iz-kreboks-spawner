@@ -1,0 +1,35 @@
+<div class="kbx-home">
+  <header class="kbx-home__header">
+    <div class="kbx-home__topbar">
+      <span class="kbx-home__topbar-item">Farmers First storefront</span>
+      <span class="kbx-home__topbar-item">Fast checkout</span>
+      <span class="kbx-home__topbar-item">Reliable support</span>
+    </div>
+
+    <section class="kbx-home__hero" aria-label="Orders hero">
+      <div class="kbx-home__hero-copy">
+        <p class="kbx-home__overline">Kreboks Marketplace</p>
+        <h1 class="kbx-home__title">Orders</h1>
+        <p class="kbx-home__subtitle">
+          Track your activity, review invoices, and complete pending payments from a single dashboard.
+        </p>
+      </div>
+      <div class="kbx-home__hero-actions">
+        <a class="kbx-home__btn kbx-home__btn--primary" href="/catalog">Browse Catalog</a>
+        <a class="kbx-home__btn kbx-home__btn--secondary" href="/cart">Open Cart</a>
+      </div>
+    </section>
+  </header>
+
+  <nav class="kbx-home__tabs" aria-label="Orders sections">
+    <span class="kbx-home__tab kbx-home__tab--active">Recent Orders</span>
+    <span class="kbx-home__tab">Invoices</span>
+    <span class="kbx-home__tab">Payments</span>
+  </nav>
+
+  <section class="kbx-home__content">
+    <div class="orders-grid">
+      {{SLOT}}
+    </div>
+  </section>
+</div>

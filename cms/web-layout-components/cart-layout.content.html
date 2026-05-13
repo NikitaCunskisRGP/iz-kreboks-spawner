@@ -1,0 +1,74 @@
+<div class="cart-page">
+  <div class="cart-page__head">
+    <h1 class="cart-page__title">Tavs grozs</h1>
+    <p class="cart-page__meta">
+      <strong data-cart-bind="count">0</strong>
+      preces · kopā
+      <strong data-cart-bind="total">0.00</strong> €
+    </p>
+  </div>
+
+  <section class="cart-panel" role="region" aria-label="Grozs">
+    <header class="cart-header">
+      <div>
+        <p class="cart-title">Pārbaudi produktus pirms apmaksas</p>
+      </div>
+    </header>
+
+    <div class="cart-empty" data-cart-visibility="empty">
+      <p>Tavs grozs ir tukšs.</p>
+      <p class="cart-empty-note">Pievieno produktus, lai veiktu pasūtījumu.</p>
+    </div>
+
+    <ul class="cart-items" data-cart-list data-cart-visibility="filled">
+      <template data-cart-template="item">
+        <li class="cart-item">
+          <div class="cart-item-image">
+            <img data-cart-field="image" alt="" />
+          </div>
+
+          <div class="cart-item-body">
+            <div class="cart-item-main">
+              <div class="cart-item-title" data-cart-field="name"></div>
+              <div class="cart-item-prices">
+                <span class="cart-item-price" data-cart-field="price"></span>
+                <span class="cart-item-price-old" data-cart-field="discounted_price"></span>
+              </div>
+            </div>
+
+            <div class="cart-item-controls">
+              <div class="cart-qty">
+                <button type="button" data-cart-action="remove" data-cart-id="auto" aria-label="Samazināt">−</button>
+                <input type="text" readonly data-cart-field="quantity" />
+                <button type="button" data-cart-action="add" data-cart-id="auto" aria-label="Palielināt">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-cart-action="remove" data-cart-id="auto">Noņemt</button>
+            </div>
+          </div>
+        </li>
+      </template>
+    </ul>
+
+    <footer class="cart-footer" data-cart-visibility="filled">
+      <div class="cart-totals">
+        <div class="cart-total-row">
+          <span>Starpsumma</span>
+          <strong data-cart-bind="subtotal">0.00</strong>
+        </div>
+        <div class="cart-total-row">
+          <span>Atlaide</span>
+          <strong data-cart-bind="discounted_total">0.00</strong>
+        </div>
+        <div class="cart-total-row cart-total-main">
+          <span>Kopā</span>
+          <strong data-cart-bind="total">0.00</strong>
+        </div>
+      </div>
+
+      <div class="cart-actions">
+        <button class="cart-clear" type="button" data-cart-action="clear">Notīrīt</button>
+        <button class="cart-checkout" type="button" data-cart-action="checkout">Apmaksāt</button>
+      </div>
+    </footer>
+  </section>
+</div>

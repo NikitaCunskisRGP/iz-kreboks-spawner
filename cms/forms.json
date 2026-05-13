@@ -1,0 +1,30 @@
+[
+    {
+        "public_id": "auth-login",
+        "title": "Login",
+        "method": "POST",
+        "action": "/api/login",
+        "structure": []
+    },
+    {
+        "public_id": "auth-register",
+        "title": "Register",
+        "method": "POST",
+        "action": "/api/register",
+        "structure": []
+    },
+    {
+        "public_id": "auth-reset",
+        "title": "Reset Password",
+        "method": "POST",
+        "action": "/api/password/reset",
+        "structure": []
+    },
+    {
+        "public_id": "search",
+        "title": "Search",
+        "method": "GET",
+        "action": "/api/search",
+        "structure": []
+    }
+]

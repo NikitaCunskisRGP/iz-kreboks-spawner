@@ -1,0 +1,27 @@
+[
+    {
+        "status_key": "created",
+        "event_key": "invoice_issued",
+        "next_status_key": "awaiting_payment",
+        "sort_order": 0
+    },
+    {
+        "status_key": "awaiting_payment",
+        "event_key": "payment_succeeded",
+        "next_status_key": "paid",
+        "sort_order": 1
+    },
+    {
+        "status_key": "paid",
+        "event_key": "shipped",
+        "next_status_key": "shipped",
+        "sort_order": 2
+    },
+    {
+        "status_key": "shipped",
+        "event_key": "delivered",
+        "next_status_key": "delivered",
+        "sort_order": 3,
+        "is_final": true
+    }
+]

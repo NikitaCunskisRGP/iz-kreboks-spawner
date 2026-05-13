@@ -1,0 +1,211 @@
+/* Chat launcher + dropdown slot — mirrors the .kbx-cart-* pattern.
+   - .kbx-chat-btn is the trigger in the nav.
+   - .kbx-chat-slot hosts the Vue ChatDock via `data-slot="chat"`; the Vue app
+     teleports the panel into this element in inline mode, so the slot
+     container controls size/position.
+   - Vue handles open/close state; the slot stays in the DOM but ChatDock
+     renders nothing when closed. */
+
+.kbx-chat-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.kbx-chat-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2937;
+  cursor: pointer;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.kbx-chat-btn:hover {
+  border-color: var(--kbx-green, #1f6f2c);
+  box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+.kbx-chat-btn__label {
+  line-height: 1;
+}
+
+.kbx-chat-slot {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  height: 520px;
+  max-height: calc(100vh - 120px);
+  z-index: 1000;
+}
+
+/* ChatDock renders the panel inside .kbx-chat-slot in inline mode. When the
+   dock is closed, ChatDock emits NO DOM (see `v-if="!inline || open"` in
+   ChatDock.vue), so the slot is empty — hide it completely so its 360x520 box
+   doesn't sit invisibly over page content and intercept clicks. */
+.kbx-chat-slot:empty {
+  display: none;
+}
+.kbx-chat-slot .chat-dock {
+  height: 100%;
+  width: 100%;
+}
+.kbx-chat-slot .chat-dock__panel {
+  border-radius: var(--kbx-radius-lg, 16px);
+  box-shadow: var(--kbx-shadow-lg, 0 24px 48px -16px rgba(15,23,42,.18));
+  border: 1px solid var(--kbx-border, #e5e7eb);
+  overflow: hidden;
+  font-family: var(--kbx-font, "Inter", system-ui, sans-serif);
+}
+
+/* Kreboks brand theme: green gradient header + green client bubbles +
+   green send button. Mirrors the .kbx-cart-* slot panel for visual
+   continuity across the storefront. The Vue component's scoped purple
+   defaults stay intact for non-Kreboks tenants — these overrides apply
+   only when the dock is teleported into the .kbx-chat-slot. */
+
+.kbx-chat-slot .chat-dock__header {
+  background: linear-gradient(135deg, var(--kbx-green, #1f6f2c) 0%, #34a853 100%);
+  color: #ffffff;
+  padding: 12px 14px;
+}
+.kbx-chat-slot .chat-dock__header strong {
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+.kbx-chat-slot .chat-dock__end {
+  background: rgba(255,255,255,.18);
+  border: 1px solid rgba(255,255,255,.4);
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: .75rem;
+  font-weight: 500;
+}
+.kbx-chat-slot .chat-dock__end:hover {
+  background: rgba(255,255,255,.28);
+}
+.kbx-chat-slot .chat-dock__close {
+  color: #ffffff;
+  opacity: .9;
+  border-radius: 999px;
+  width: 26px; height: 26px;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.kbx-chat-slot .chat-dock__close:hover {
+  background: rgba(255,255,255,.2);
+  opacity: 1;
+}
+
+.kbx-chat-slot .chat-dock__stream {
+  background: var(--kbx-surface-2, #f9fafb);
+  padding: 14px;
+  gap: 8px;
+}
+.kbx-chat-slot .chat-dock__hint {
+  color: var(--kbx-muted, #6b7280);
+  font-size: .75rem;
+}
+
+.kbx-chat-slot .chat-dock__bubble {
+  border-radius: 14px;
+  padding: 8px 12px;
+  font-size: .875rem;
+  line-height: 1.45;
+  box-shadow: 0 1px 1px rgba(15,23,42,.04);
+}
+/* Inbound (admin → client) — neutral surface with ink text */
+.kbx-chat-slot .chat-dock__bubble:not(.chat-dock__bubble--client):not(.chat-dock__bubble--system) {
+  background: var(--kbx-surface, #ffffff);
+  color: var(--kbx-ink, #0f172a);
+  border: 1px solid var(--kbx-border, #e5e7eb);
+}
+/* Outbound (client) — Kreboks green */
+.kbx-chat-slot .chat-dock__bubble--client {
+  background: var(--kbx-green, #1f6f2c);
+  color: #ffffff;
+  border: none;
+}
+.kbx-chat-slot .chat-dock__bubble--system {
+  background: var(--kbx-accent-soft, #fef3c7);
+  color: var(--kbx-ink-2, #1f2937);
+  border: 1px solid #fcd34d;
+}
+.kbx-chat-slot .chat-dock__meta { font-size: .625rem; }
+
+.kbx-chat-slot .chat-dock__status {
+  color: var(--kbx-muted, #6b7280);
+  padding: 14px 16px;
+  font-size: .8125rem;
+}
+.kbx-chat-slot .chat-dock__status--error { color: var(--kbx-danger, #dc2626); }
+
+.kbx-chat-slot .chat-dock__typing {
+  background: var(--kbx-green-soft, #e8f4ec);
+  border-top: 1px solid #c8e6cf;
+  color: var(--kbx-green, #1f6f2c);
+  padding: 6px 14px;
+  font-size: .75rem;
+}
+.kbx-chat-slot .chat-dock__typing-dot {
+  background: var(--kbx-green, #1f6f2c);
+}
+
+.kbx-chat-slot .chat-dock__form {
+  padding: 12px;
+  border-top: 1px solid var(--kbx-border, #e5e7eb);
+  background: var(--kbx-surface, #ffffff);
+}
+.kbx-chat-slot .chat-dock__form textarea {
+  border: 1px solid var(--kbx-border-strong, #d1d5db);
+  border-radius: var(--kbx-radius, 10px);
+  padding: 8px 10px;
+  font-family: inherit;
+  font-size: .875rem;
+  background: var(--kbx-surface, #ffffff);
+  color: var(--kbx-ink, #0f172a);
+  outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.kbx-chat-slot .chat-dock__form textarea:focus {
+  border-color: var(--kbx-green, #1f6f2c);
+  box-shadow: 0 0 0 3px rgba(31,111,44,.15);
+}
+.kbx-chat-slot .chat-dock__form button[type="submit"] {
+  background: var(--kbx-green, #1f6f2c);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--kbx-radius, 10px);
+  padding: 8px 16px;
+  font-weight: 600;
+  font-size: .875rem;
+  cursor: pointer;
+  transition: background-color .15s ease;
+}
+.kbx-chat-slot .chat-dock__form button[type="submit"]:hover {
+  background: var(--kbx-green-hover, #2d7a3a);
+}
+.kbx-chat-slot .chat-dock__form button[disabled] {
+  opacity: .55;
+  cursor: not-allowed;
+}
+.kbx-chat-slot .chat-dock__attach { color: var(--kbx-muted, #6b7280); }
+
+@media (max-width: 640px) {
+  .kbx-chat-btn__label { display: none; }
+  .kbx-chat-slot {
+    position: fixed;
+    top: auto;
+    bottom: 16px;
+    right: 16px;
+    left: 16px;
+    width: auto;
+    height: 70vh;
+  }
+}

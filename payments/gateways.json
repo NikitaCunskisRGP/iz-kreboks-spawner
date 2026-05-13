@@ -1,0 +1,9 @@
+[
+    {
+        "slug": "fake",
+        "provider": "fake",
+        "display_name": "Test Gateway",
+        "status": "active",
+        "is_default": true
+    }
+]

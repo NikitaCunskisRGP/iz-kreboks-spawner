@@ -1,0 +1,28 @@
+<article class="order-card">
+  <header class="order-card__header">
+    <div>
+      <p class="order-card__eyebrow">Order</p>
+      <h2 class="order-card__title">#{{id}}</h2>
+    </div>
+    <span class="order-card__status">{{status_key}}</span>
+  </header>
+
+  <div class="order-card__meta">Placed on {{created_at}}</div>
+
+  <div class="order-card__items" aria-label="Order items">
+    {{__foreach(items) as item}}
+      <div class="order-card__item">
+        <span class="order-card__item-name">{{item.name}}</span>
+        <span class="order-card__item-price">{{item.quantity}} x {{item.unit_price}}</span>
+      </div>
+    {{__endforeach}}
+  </div>
+
+  <footer class="order-card__footer">
+    <div class="order-card__total">Total: {{total}}</div>
+    <div class="order-card__actions">
+      <span class="order-card__invoice-wrap">{{invoice_link}}</span>
+      <span class="order-card__pay-wrap">{{pay_button}}</span>
+    </div>
+  </footer>
+</article>

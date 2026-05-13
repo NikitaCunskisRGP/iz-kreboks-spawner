@@ -1,0 +1,26 @@
+[
+    {
+        "code": "mineralmesli",
+        "name": "Mineral fertilizers"
+    },
+    {
+        "code": "seklas",
+        "name": "Seeds"
+    },
+    {
+        "code": "augu-aizsardziba",
+        "name": "Plant protection"
+    },
+    {
+        "code": "lopbariba",
+        "name": "Animal feed"
+    },
+    {
+        "code": "tehnika",
+        "name": "Agricultural machinery"
+    },
+    {
+        "code": "inventars",
+        "name": "Tools and workwear"
+    }
+]

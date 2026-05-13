@@ -1,0 +1,1058 @@
+[
+    {
+        "slug": "mineralmesli",
+        "parent_slug": null,
+        "position": 1,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Minerālmēsli",
+                "description_html": "<p>Minerālmēsli — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "mineralmesli",
+                "meta_title": "Minerālmēsli",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Minerālmēsli ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Mineral fertilizers",
+                "description_html": "<p>Mineral fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mineralmesli-en",
+                "meta_title": "Mineral fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Mineral fertilizers delivered across Latvia."
+            },
+            "de": {
+                "name": "Mineral fertilizers",
+                "description_html": "<p>Mineral fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mineralmesli-de",
+                "meta_title": "Mineral fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Mineral fertilizers delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "mm-kompleksie",
+        "parent_slug": "mineralmesli",
+        "position": 1,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Kompleksie mēslojumi",
+                "description_html": "<p>Kompleksie mēslojumi — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "mm-kompleksie",
+                "meta_title": "Kompleksie mēslojumi",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Kompleksie mēslojumi ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Complex fertilizers",
+                "description_html": "<p>Complex fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mm-kompleksie-en",
+                "meta_title": "Complex fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Complex fertilizers delivered across Latvia."
+            },
+            "de": {
+                "name": "Complex fertilizers",
+                "description_html": "<p>Complex fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mm-kompleksie-de",
+                "meta_title": "Complex fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Complex fertilizers delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "mm-slapekla",
+        "parent_slug": "mineralmesli",
+        "position": 2,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Slāpekļa mēslojumi",
+                "description_html": "<p>Slāpekļa mēslojumi — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "mm-slapekla",
+                "meta_title": "Slāpekļa mēslojumi",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Slāpekļa mēslojumi ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Nitrogen fertilizers",
+                "description_html": "<p>Nitrogen fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mm-slapekla-en",
+                "meta_title": "Nitrogen fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Nitrogen fertilizers delivered across Latvia."
+            },
+            "de": {
+                "name": "Nitrogen fertilizers",
+                "description_html": "<p>Nitrogen fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mm-slapekla-de",
+                "meta_title": "Nitrogen fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Nitrogen fertilizers delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "mm-fosfora",
+        "parent_slug": "mineralmesli",
+        "position": 3,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Fosfora mēslojumi",
+                "description_html": "<p>Fosfora mēslojumi — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "mm-fosfora",
+                "meta_title": "Fosfora mēslojumi",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Fosfora mēslojumi ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Phosphorus fertilizers",
+                "description_html": "<p>Phosphorus fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mm-fosfora-en",
+                "meta_title": "Phosphorus fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Phosphorus fertilizers delivered across Latvia."
+            },
+            "de": {
+                "name": "Phosphorus fertilizers",
+                "description_html": "<p>Phosphorus fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mm-fosfora-de",
+                "meta_title": "Phosphorus fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Phosphorus fertilizers delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "mm-kalija",
+        "parent_slug": "mineralmesli",
+        "position": 4,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Kālija mēslojumi",
+                "description_html": "<p>Kālija mēslojumi — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "mm-kalija",
+                "meta_title": "Kālija mēslojumi",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Kālija mēslojumi ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Potassium fertilizers",
+                "description_html": "<p>Potassium fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mm-kalija-en",
+                "meta_title": "Potassium fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Potassium fertilizers delivered across Latvia."
+            },
+            "de": {
+                "name": "Potassium fertilizers",
+                "description_html": "<p>Potassium fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mm-kalija-de",
+                "meta_title": "Potassium fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Potassium fertilizers delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "mm-mikro",
+        "parent_slug": "mineralmesli",
+        "position": 5,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Mikroelementu mēslojumi",
+                "description_html": "<p>Mikroelementu mēslojumi — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "mm-mikro",
+                "meta_title": "Mikroelementu mēslojumi",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Mikroelementu mēslojumi ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Micronutrient fertilizers",
+                "description_html": "<p>Micronutrient fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mm-mikro-en",
+                "meta_title": "Micronutrient fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Micronutrient fertilizers delivered across Latvia."
+            },
+            "de": {
+                "name": "Micronutrient fertilizers",
+                "description_html": "<p>Micronutrient fertilizers — quality selection for Latvian farmers.</p>",
+                "slug": "mm-mikro-de",
+                "meta_title": "Micronutrient fertilizers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Micronutrient fertilizers delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "seklas",
+        "parent_slug": null,
+        "position": 2,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Sēklas",
+                "description_html": "<p>Sēklas — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "seklas",
+                "meta_title": "Sēklas",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Sēklas ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Seeds",
+                "description_html": "<p>Seeds — quality selection for Latvian farmers.</p>",
+                "slug": "seklas-en",
+                "meta_title": "Seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Seeds delivered across Latvia."
+            },
+            "de": {
+                "name": "Seeds",
+                "description_html": "<p>Seeds — quality selection for Latvian farmers.</p>",
+                "slug": "seklas-de",
+                "meta_title": "Seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Seeds delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "s-labibas",
+        "parent_slug": "seklas",
+        "position": 1,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Labības sēklas",
+                "description_html": "<p>Labības sēklas — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "s-labibas",
+                "meta_title": "Labības sēklas",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Labības sēklas ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Cereal seeds",
+                "description_html": "<p>Cereal seeds — quality selection for Latvian farmers.</p>",
+                "slug": "s-labibas-en",
+                "meta_title": "Cereal seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Cereal seeds delivered across Latvia."
+            },
+            "de": {
+                "name": "Cereal seeds",
+                "description_html": "<p>Cereal seeds — quality selection for Latvian farmers.</p>",
+                "slug": "s-labibas-de",
+                "meta_title": "Cereal seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Cereal seeds delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "s-ellas",
+        "parent_slug": "seklas",
+        "position": 2,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Eļļas augu sēklas",
+                "description_html": "<p>Eļļas augu sēklas — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "s-ellas",
+                "meta_title": "Eļļas augu sēklas",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Eļļas augu sēklas ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Oilseed seeds",
+                "description_html": "<p>Oilseed seeds — quality selection for Latvian farmers.</p>",
+                "slug": "s-ellas-en",
+                "meta_title": "Oilseed seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Oilseed seeds delivered across Latvia."
+            },
+            "de": {
+                "name": "Oilseed seeds",
+                "description_html": "<p>Oilseed seeds — quality selection for Latvian farmers.</p>",
+                "slug": "s-ellas-de",
+                "meta_title": "Oilseed seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Oilseed seeds delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "s-zalaju",
+        "parent_slug": "seklas",
+        "position": 3,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Zālāju sēklas",
+                "description_html": "<p>Zālāju sēklas — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "s-zalaju",
+                "meta_title": "Zālāju sēklas",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Zālāju sēklas ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Grass seeds",
+                "description_html": "<p>Grass seeds — quality selection for Latvian farmers.</p>",
+                "slug": "s-zalaju-en",
+                "meta_title": "Grass seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Grass seeds delivered across Latvia."
+            },
+            "de": {
+                "name": "Grass seeds",
+                "description_html": "<p>Grass seeds — quality selection for Latvian farmers.</p>",
+                "slug": "s-zalaju-de",
+                "meta_title": "Grass seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Grass seeds delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "s-darzenu",
+        "parent_slug": "seklas",
+        "position": 4,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Dārzeņu sēklas",
+                "description_html": "<p>Dārzeņu sēklas — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "s-darzenu",
+                "meta_title": "Dārzeņu sēklas",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Dārzeņu sēklas ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Vegetable seeds",
+                "description_html": "<p>Vegetable seeds — quality selection for Latvian farmers.</p>",
+                "slug": "s-darzenu-en",
+                "meta_title": "Vegetable seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Vegetable seeds delivered across Latvia."
+            },
+            "de": {
+                "name": "Vegetable seeds",
+                "description_html": "<p>Vegetable seeds — quality selection for Latvian farmers.</p>",
+                "slug": "s-darzenu-de",
+                "meta_title": "Vegetable seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Vegetable seeds delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "s-zalbaribas",
+        "parent_slug": "seklas",
+        "position": 5,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Zaļbarības sēklas",
+                "description_html": "<p>Zaļbarības sēklas — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "s-zalbaribas",
+                "meta_title": "Zaļbarības sēklas",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Zaļbarības sēklas ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Green fodder seeds",
+                "description_html": "<p>Green fodder seeds — quality selection for Latvian farmers.</p>",
+                "slug": "s-zalbaribas-en",
+                "meta_title": "Green fodder seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Green fodder seeds delivered across Latvia."
+            },
+            "de": {
+                "name": "Green fodder seeds",
+                "description_html": "<p>Green fodder seeds — quality selection for Latvian farmers.</p>",
+                "slug": "s-zalbaribas-de",
+                "meta_title": "Green fodder seeds",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Green fodder seeds delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "augu-aizsardziba",
+        "parent_slug": null,
+        "position": 3,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Augu aizsardzība",
+                "description_html": "<p>Augu aizsardzība — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "augu-aizsardziba",
+                "meta_title": "Augu aizsardzība",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Augu aizsardzība ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Plant protection",
+                "description_html": "<p>Plant protection — quality selection for Latvian farmers.</p>",
+                "slug": "augu-aizsardziba-en",
+                "meta_title": "Plant protection",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Plant protection delivered across Latvia."
+            },
+            "de": {
+                "name": "Plant protection",
+                "description_html": "<p>Plant protection — quality selection for Latvian farmers.</p>",
+                "slug": "augu-aizsardziba-de",
+                "meta_title": "Plant protection",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Plant protection delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "aa-herbicidi",
+        "parent_slug": "augu-aizsardziba",
+        "position": 1,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Herbicīdi",
+                "description_html": "<p>Herbicīdi — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "aa-herbicidi",
+                "meta_title": "Herbicīdi",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Herbicīdi ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Herbicides",
+                "description_html": "<p>Herbicides — quality selection for Latvian farmers.</p>",
+                "slug": "aa-herbicidi-en",
+                "meta_title": "Herbicides",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Herbicides delivered across Latvia."
+            },
+            "de": {
+                "name": "Herbicides",
+                "description_html": "<p>Herbicides — quality selection for Latvian farmers.</p>",
+                "slug": "aa-herbicidi-de",
+                "meta_title": "Herbicides",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Herbicides delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "aa-fungicidi",
+        "parent_slug": "augu-aizsardziba",
+        "position": 2,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Fungicīdi",
+                "description_html": "<p>Fungicīdi — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "aa-fungicidi",
+                "meta_title": "Fungicīdi",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Fungicīdi ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Fungicides",
+                "description_html": "<p>Fungicides — quality selection for Latvian farmers.</p>",
+                "slug": "aa-fungicidi-en",
+                "meta_title": "Fungicides",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Fungicides delivered across Latvia."
+            },
+            "de": {
+                "name": "Fungicides",
+                "description_html": "<p>Fungicides — quality selection for Latvian farmers.</p>",
+                "slug": "aa-fungicidi-de",
+                "meta_title": "Fungicides",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Fungicides delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "aa-insekticidi",
+        "parent_slug": "augu-aizsardziba",
+        "position": 3,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Insekticīdi",
+                "description_html": "<p>Insekticīdi — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "aa-insekticidi",
+                "meta_title": "Insekticīdi",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Insekticīdi ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Insecticides",
+                "description_html": "<p>Insecticides — quality selection for Latvian farmers.</p>",
+                "slug": "aa-insekticidi-en",
+                "meta_title": "Insecticides",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Insecticides delivered across Latvia."
+            },
+            "de": {
+                "name": "Insecticides",
+                "description_html": "<p>Insecticides — quality selection for Latvian farmers.</p>",
+                "slug": "aa-insekticidi-de",
+                "meta_title": "Insecticides",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Insecticides delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "aa-regulatori",
+        "parent_slug": "augu-aizsardziba",
+        "position": 4,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Augšanas regulatori",
+                "description_html": "<p>Augšanas regulatori — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "aa-regulatori",
+                "meta_title": "Augšanas regulatori",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Augšanas regulatori ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Growth regulators",
+                "description_html": "<p>Growth regulators — quality selection for Latvian farmers.</p>",
+                "slug": "aa-regulatori-en",
+                "meta_title": "Growth regulators",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Growth regulators delivered across Latvia."
+            },
+            "de": {
+                "name": "Growth regulators",
+                "description_html": "<p>Growth regulators — quality selection for Latvian farmers.</p>",
+                "slug": "aa-regulatori-de",
+                "meta_title": "Growth regulators",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Growth regulators delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "lopbariba",
+        "parent_slug": null,
+        "position": 4,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Lopbarība",
+                "description_html": "<p>Lopbarība — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "lopbariba",
+                "meta_title": "Lopbarība",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Lopbarība ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Animal feed",
+                "description_html": "<p>Animal feed — quality selection for Latvian farmers.</p>",
+                "slug": "lopbariba-en",
+                "meta_title": "Animal feed",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Animal feed delivered across Latvia."
+            },
+            "de": {
+                "name": "Animal feed",
+                "description_html": "<p>Animal feed — quality selection for Latvian farmers.</p>",
+                "slug": "lopbariba-de",
+                "meta_title": "Animal feed",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Animal feed delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "lb-liellopiem",
+        "parent_slug": "lopbariba",
+        "position": 1,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Liellopiem",
+                "description_html": "<p>Liellopiem — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "lb-liellopiem",
+                "meta_title": "Liellopiem",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Liellopiem ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Cattle feed",
+                "description_html": "<p>Cattle feed — quality selection for Latvian farmers.</p>",
+                "slug": "lb-liellopiem-en",
+                "meta_title": "Cattle feed",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Cattle feed delivered across Latvia."
+            },
+            "de": {
+                "name": "Cattle feed",
+                "description_html": "<p>Cattle feed — quality selection for Latvian farmers.</p>",
+                "slug": "lb-liellopiem-de",
+                "meta_title": "Cattle feed",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Cattle feed delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "lb-cukam",
+        "parent_slug": "lopbariba",
+        "position": 2,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Cūkām",
+                "description_html": "<p>Cūkām — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "lb-cukam",
+                "meta_title": "Cūkām",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Cūkām ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Pig feed",
+                "description_html": "<p>Pig feed — quality selection for Latvian farmers.</p>",
+                "slug": "lb-cukam-en",
+                "meta_title": "Pig feed",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Pig feed delivered across Latvia."
+            },
+            "de": {
+                "name": "Pig feed",
+                "description_html": "<p>Pig feed — quality selection for Latvian farmers.</p>",
+                "slug": "lb-cukam-de",
+                "meta_title": "Pig feed",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Pig feed delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "lb-majputniem",
+        "parent_slug": "lopbariba",
+        "position": 3,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Mājputniem",
+                "description_html": "<p>Mājputniem — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "lb-majputniem",
+                "meta_title": "Mājputniem",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Mājputniem ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Poultry feed",
+                "description_html": "<p>Poultry feed — quality selection for Latvian farmers.</p>",
+                "slug": "lb-majputniem-en",
+                "meta_title": "Poultry feed",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Poultry feed delivered across Latvia."
+            },
+            "de": {
+                "name": "Poultry feed",
+                "description_html": "<p>Poultry feed — quality selection for Latvian farmers.</p>",
+                "slug": "lb-majputniem-de",
+                "meta_title": "Poultry feed",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Poultry feed delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "lb-piedevas",
+        "parent_slug": "lopbariba",
+        "position": 4,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Piedevas",
+                "description_html": "<p>Piedevas — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "lb-piedevas",
+                "meta_title": "Piedevas",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Piedevas ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Feed additives",
+                "description_html": "<p>Feed additives — quality selection for Latvian farmers.</p>",
+                "slug": "lb-piedevas-en",
+                "meta_title": "Feed additives",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Feed additives delivered across Latvia."
+            },
+            "de": {
+                "name": "Feed additives",
+                "description_html": "<p>Feed additives — quality selection for Latvian farmers.</p>",
+                "slug": "lb-piedevas-de",
+                "meta_title": "Feed additives",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Feed additives delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "tehnika",
+        "parent_slug": null,
+        "position": 5,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Lauksaimniecības tehnika",
+                "description_html": "<p>Lauksaimniecības tehnika — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "tehnika",
+                "meta_title": "Lauksaimniecības tehnika",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Lauksaimniecības tehnika ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Agricultural machinery",
+                "description_html": "<p>Agricultural machinery — quality selection for Latvian farmers.</p>",
+                "slug": "tehnika-en",
+                "meta_title": "Agricultural machinery",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Agricultural machinery delivered across Latvia."
+            },
+            "de": {
+                "name": "Agricultural machinery",
+                "description_html": "<p>Agricultural machinery — quality selection for Latvian farmers.</p>",
+                "slug": "tehnika-de",
+                "meta_title": "Agricultural machinery",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Agricultural machinery delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "teh-traktori",
+        "parent_slug": "tehnika",
+        "position": 1,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Traktori",
+                "description_html": "<p>Traktori — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "teh-traktori",
+                "meta_title": "Traktori",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Traktori ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Tractors",
+                "description_html": "<p>Tractors — quality selection for Latvian farmers.</p>",
+                "slug": "teh-traktori-en",
+                "meta_title": "Tractors",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Tractors delivered across Latvia."
+            },
+            "de": {
+                "name": "Tractors",
+                "description_html": "<p>Tractors — quality selection for Latvian farmers.</p>",
+                "slug": "teh-traktori-de",
+                "meta_title": "Tractors",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Tractors delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "teh-pljaujmas",
+        "parent_slug": "tehnika",
+        "position": 2,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Pļaujmašīnas",
+                "description_html": "<p>Pļaujmašīnas — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "teh-pljaujmas",
+                "meta_title": "Pļaujmašīnas",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Pļaujmašīnas ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Mowers",
+                "description_html": "<p>Mowers — quality selection for Latvian farmers.</p>",
+                "slug": "teh-pljaujmas-en",
+                "meta_title": "Mowers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Mowers delivered across Latvia."
+            },
+            "de": {
+                "name": "Mowers",
+                "description_html": "<p>Mowers — quality selection for Latvian farmers.</p>",
+                "slug": "teh-pljaujmas-de",
+                "meta_title": "Mowers",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Mowers delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "teh-arkli",
+        "parent_slug": "tehnika",
+        "position": 3,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Arkli un kultivatori",
+                "description_html": "<p>Arkli un kultivatori — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "teh-arkli",
+                "meta_title": "Arkli un kultivatori",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Arkli un kultivatori ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Ploughs and cultivators",
+                "description_html": "<p>Ploughs and cultivators — quality selection for Latvian farmers.</p>",
+                "slug": "teh-arkli-en",
+                "meta_title": "Ploughs and cultivators",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Ploughs and cultivators delivered across Latvia."
+            },
+            "de": {
+                "name": "Ploughs and cultivators",
+                "description_html": "<p>Ploughs and cultivators — quality selection for Latvian farmers.</p>",
+                "slug": "teh-arkli-de",
+                "meta_title": "Ploughs and cultivators",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Ploughs and cultivators delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "teh-sejmasinas",
+        "parent_slug": "tehnika",
+        "position": 4,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Sējmašīnas",
+                "description_html": "<p>Sējmašīnas — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "teh-sejmasinas",
+                "meta_title": "Sējmašīnas",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Sējmašīnas ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Seeders",
+                "description_html": "<p>Seeders — quality selection for Latvian farmers.</p>",
+                "slug": "teh-sejmasinas-en",
+                "meta_title": "Seeders",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Seeders delivered across Latvia."
+            },
+            "de": {
+                "name": "Seeders",
+                "description_html": "<p>Seeders — quality selection for Latvian farmers.</p>",
+                "slug": "teh-sejmasinas-de",
+                "meta_title": "Seeders",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Seeders delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "teh-rezerves",
+        "parent_slug": "tehnika",
+        "position": 5,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Rezerves daļas",
+                "description_html": "<p>Rezerves daļas — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "teh-rezerves",
+                "meta_title": "Rezerves daļas",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Rezerves daļas ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Spare parts",
+                "description_html": "<p>Spare parts — quality selection for Latvian farmers.</p>",
+                "slug": "teh-rezerves-en",
+                "meta_title": "Spare parts",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Spare parts delivered across Latvia."
+            },
+            "de": {
+                "name": "Spare parts",
+                "description_html": "<p>Spare parts — quality selection for Latvian farmers.</p>",
+                "slug": "teh-rezerves-de",
+                "meta_title": "Spare parts",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Spare parts delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "inventars",
+        "parent_slug": null,
+        "position": 6,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Inventārs un darba apģērbs",
+                "description_html": "<p>Inventārs un darba apģērbs — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "inventars",
+                "meta_title": "Inventārs un darba apģērbs",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Inventārs un darba apģērbs ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Tools and workwear",
+                "description_html": "<p>Tools and workwear — quality selection for Latvian farmers.</p>",
+                "slug": "inventars-en",
+                "meta_title": "Tools and workwear",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Tools and workwear delivered across Latvia."
+            },
+            "de": {
+                "name": "Tools and workwear",
+                "description_html": "<p>Tools and workwear — quality selection for Latvian farmers.</p>",
+                "slug": "inventars-de",
+                "meta_title": "Tools and workwear",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Tools and workwear delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "inv-instrumenti",
+        "parent_slug": "inventars",
+        "position": 1,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Rokas instrumenti",
+                "description_html": "<p>Rokas instrumenti — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "inv-instrumenti",
+                "meta_title": "Rokas instrumenti",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Rokas instrumenti ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Hand tools",
+                "description_html": "<p>Hand tools — quality selection for Latvian farmers.</p>",
+                "slug": "inv-instrumenti-en",
+                "meta_title": "Hand tools",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Hand tools delivered across Latvia."
+            },
+            "de": {
+                "name": "Hand tools",
+                "description_html": "<p>Hand tools — quality selection for Latvian farmers.</p>",
+                "slug": "inv-instrumenti-de",
+                "meta_title": "Hand tools",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Hand tools delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "inv-apgerbs",
+        "parent_slug": "inventars",
+        "position": 2,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "Darba apģērbs",
+                "description_html": "<p>Darba apģērbs — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "inv-apgerbs",
+                "meta_title": "Darba apģērbs",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "Darba apģērbs ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "Workwear",
+                "description_html": "<p>Workwear — quality selection for Latvian farmers.</p>",
+                "slug": "inv-apgerbs-en",
+                "meta_title": "Workwear",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Workwear delivered across Latvia."
+            },
+            "de": {
+                "name": "Workwear",
+                "description_html": "<p>Workwear — quality selection for Latvian farmers.</p>",
+                "slug": "inv-apgerbs-de",
+                "meta_title": "Workwear",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "Workwear delivered across Latvia."
+            }
+        }
+    },
+    {
+        "slug": "inv-ial",
+        "parent_slug": "inventars",
+        "position": 3,
+        "display_mode": "products_and_description",
+        "is_visible_in_menu": true,
+        "translations": {
+            "lv": {
+                "name": "IAL un drošība",
+                "description_html": "<p>IAL un drošība — kvalitatīvs sortiments Latvijas zemniekiem.</p>",
+                "slug": "inv-ial",
+                "meta_title": "IAL un drošība",
+                "meta_keywords": "lauksaimnieciba,kreboks,zemnieki",
+                "meta_description": "IAL un drošība ar piegādi visā Latvijā."
+            },
+            "eng": {
+                "name": "PPE and safety",
+                "description_html": "<p>PPE and safety — quality selection for Latvian farmers.</p>",
+                "slug": "inv-ial-en",
+                "meta_title": "PPE and safety",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "PPE and safety delivered across Latvia."
+            },
+            "de": {
+                "name": "PPE and safety",
+                "description_html": "<p>PPE and safety — quality selection for Latvian farmers.</p>",
+                "slug": "inv-ial-de",
+                "meta_title": "PPE and safety",
+                "meta_keywords": "agriculture,kreboks,farmers",
+                "meta_description": "PPE and safety delivered across Latvia."
+            }
+        }
+    }
+]
