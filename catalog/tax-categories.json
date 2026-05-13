@@ -5,8 +5,8 @@
         "description": "Latvian standard VAT 21%.",
         "rates": [
             {
-                "name": "LV VAT 21%",
-                "country": "LV",
+                "identifier": "lv-vat-21",
+                "country_code": "LV",
                 "rate": 21
             }
         ]
@@ -17,8 +17,8 @@
         "description": "Latvian reduced VAT 12%.",
         "rates": [
             {
-                "name": "LV VAT 12%",
-                "country": "LV",
+                "identifier": "lv-vat-12",
+                "country_code": "LV",
                 "rate": 12
             }
         ]
